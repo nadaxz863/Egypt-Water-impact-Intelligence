@@ -1,0 +1,257 @@
+feature,mean_abs_shap,model
+num__yield_mom1,0.015506444570983581,yield_sensitivity
+num__yield_dev3,0.014700372978326078,yield_sensitivity
+num__area_mom1,0.005402148091943585,yield_sensitivity
+num__log_y_lag1,0.004918979104327756,yield_sensitivity
+num__trwr_per_capita_m3_lag1,0.0043547080976638255,yield_sensitivity
+num__prod_mom1,0.004218354561939237,yield_sensitivity
+num__pev_lag1,0.0033281918661916703,yield_sensitivity
+num__swvl1_lag1,0.0023405624725660514,yield_sensitivity
+num__t2m_celsius_lag1,0.001716073538774846,yield_sensitivity
+num__tp_lag1,0.001670101050071406,yield_sensitivity
+num__gdp_per_capita_usd_lag1,0.0013846109253539038,yield_sensitivity
+cat__crop_Lemons and limes,0.001294797138106779,yield_sensitivity
+num__agri_withdrawal_bcm_lag1,0.001071329350241884,yield_sensitivity
+cat__crop_Pomelos and grapefruits,0.0008938527874988497,yield_sensitivity
+num__water_stress_pct_lag1,0.0007822454379718054,yield_sensitivity
+cat__crop_Strawberries,0.0007258497515854496,yield_sensitivity
+"cat__crop_Seed cotton, unginned",0.0005970528721030282,yield_sensitivity
+cat__crop_Barley,0.0004637642969947828,yield_sensitivity
+"cat__crop_Onions and shallots, dry (excluding dehydrated)",0.0003890148060188925,yield_sensitivity
+cat__crop_Sweet potatoes,0.00037241580136137474,yield_sensitivity
+cat__crop_Olives,0.00032904704501595235,yield_sensitivity
+"cat__crop_Beans, dry",0.00030407453572164135,yield_sensitivity
+cat__crop_Spinach,0.0002385499762966886,yield_sensitivity
+"cat__crop_Other vegetables, fresh n.e.c.",0.0002258568633590725,yield_sensitivity
+cat__crop_Peaches and nectarines,0.00021648420990490633,yield_sensitivity
+"cat__crop_Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",0.00021342099098269624,yield_sensitivity
+cat__crop_Sugar beet,0.00018181619422571828,yield_sensitivity
+cat__crop_Quinces,0.00017481989265415756,yield_sensitivity
+cat__crop_Pears,0.00015834035302262988,yield_sensitivity
+cat__crop_Figs,0.00015573360720767148,yield_sensitivity
+cat__crop_Apricots,0.00014794775946889305,yield_sensitivity
+cat__crop_Plums and sloes,0.00014482619466088978,yield_sensitivity
+cat__crop_Linseed,0.00013860183424861227,yield_sensitivity
+"cat__crop_Peas, green",0.00010800459520982677,yield_sensitivity
+cat__crop_Okra,0.00010758841896597998,yield_sensitivity
+"cat__crop_Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",9.83769732096668e-05,yield_sensitivity
+cat__crop_Maize (corn),8.934964777699135e-05,yield_sensitivity
+"cat__crop_Broad beans and horse beans, green",8.8556245166951e-05,yield_sensitivity
+"cat__crop_Chick peas, dry",8.354390766754605e-05,yield_sensitivity
+cat__crop_Lupins,7.336278047238969e-05,yield_sensitivity
+"cat__crop_Peas, dry",7.184820916113902e-05,yield_sensitivity
+cat__crop_Grapes,6.711216339679481e-05,yield_sensitivity
+cat__crop_Taro,6.450459281612032e-05,yield_sensitivity
+cat__crop_Sorghum,5.033467035910618e-05,yield_sensitivity
+cat__crop_Soya beans,4.939687071322079e-05,yield_sensitivity
+"cat__crop_Broad beans and horse beans, dry",4.6980922936771666e-05,yield_sensitivity
+cat__crop_Sugar cane,4.104467132547299e-05,yield_sensitivity
+cat__crop_Lettuce and chicory,3.315606996002494e-05,yield_sensitivity
+"cat__crop_Groundnuts, excluding shelled",3.2910127371235956e-05,yield_sensitivity
+"cat__crop_Other citrus fruit, n.e.c.",3.2700911127714104e-05,yield_sensitivity
+cat__crop_Cantaloupes and other melons,3.0376733661372392e-05,yield_sensitivity
+cat__crop_Wheat,2.83272841749685e-05,yield_sensitivity
+"cat__crop_Cow peas, dry",2.6569393182146352e-05,yield_sensitivity
+cat__crop_Dates,2.5928268152067825e-05,yield_sensitivity
+cat__crop_Green garlic,2.481802951054089e-05,yield_sensitivity
+"cat__crop_Lentils, dry",2.06462719347057e-05,yield_sensitivity
+"cat__crop_Jute, raw or retted",1.8580847867476455e-05,yield_sensitivity
+cat__crop_Watermelons,1.848068960120406e-05,yield_sensitivity
+cat__crop_Potatoes,1.6672122776998077e-05,yield_sensitivity
+"cat__crop_Mangoes, guavas and mangosteens",1.4692655972498225e-05,yield_sensitivity
+cat__crop_Cabbages,1.3793046009902583e-05,yield_sensitivity
+cat__crop_Sunflower seed,1.3755076504238186e-05,yield_sensitivity
+"cat__crop_Other fruits, n.e.c.",1.3240075682517569e-05,yield_sensitivity
+cat__crop_Cucumbers and gherkins,1.2066514111511332e-05,yield_sensitivity
+cat__crop_Tomatoes,1.1593152950923442e-05,yield_sensitivity
+cat__crop_Eggplants (aubergines),9.910840081481018e-06,yield_sensitivity
+"cat__crop_Tangerines, mandarins, clementines",8.966625780912358e-06,yield_sensitivity
+cat__crop_Sesame seed,8.93343013646993e-06,yield_sensitivity
+"cat__crop_Edible roots and tubers with high starch or inulin content, n.e.c., fresh",8.881090864667885e-06,yield_sensitivity
+"cat__crop_Flax, raw or retted",8.438823819619093e-06,yield_sensitivity
+cat__crop_Apples,8.189966495085662e-06,yield_sensitivity
+"cat__crop_Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",8.041390636467807e-06,yield_sensitivity
+cat__crop_Artichokes,6.40385433057276e-06,yield_sensitivity
+cat__crop_Oranges,5.537039495883993e-06,yield_sensitivity
+cat__crop_Cauliflowers and broccoli,5.471556439217737e-06,yield_sensitivity
+cat__crop_Rice,4.84559178647388e-06,yield_sensitivity
+"cat__crop_Other beans, green",4.767143561259298e-06,yield_sensitivity
+cat__crop_Vetches,4.324250402276524e-06,yield_sensitivity
+"cat__crop_Pumpkins, squash and gourds",4.026307912423848e-06,yield_sensitivity
+cat__crop_Carrots and turnips,3.414894822740634e-06,yield_sensitivity
+"cat__crop_Walnuts, in shell",2.724890178174963e-06,yield_sensitivity
+cat__crop_Rye,1.9775874064289525e-06,yield_sensitivity
+"cat__crop_Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1.7328643600097962e-06,yield_sensitivity
+cat__crop_Bananas,1.7157104535922203e-06,yield_sensitivity
+cat__crop_Other pulses n.e.c.,1.567663345285733e-06,yield_sensitivity
+cat__crop_Other stone fruits,1.4326850242362194e-06,yield_sensitivity
+cat__crop_String beans,1.21933720627446e-06,yield_sensitivity
+"cat__crop_Other tropical fruits, n.e.c.",5.555495717170467e-07,yield_sensitivity
+num__prod_dev3,0.03364291787147522,production_sensitivity
+num__prod_mom1,0.014292415231466293,production_sensitivity
+num__area_mom1,0.01174002792686224,production_sensitivity
+num__yield_mom1,0.009560340084135532,production_sensitivity
+num__trwr_per_capita_m3_lag1,0.00910274125635624,production_sensitivity
+num__log_p_lag1,0.008215275593101978,production_sensitivity
+num__t2m_celsius_lag1,0.007165932562202215,production_sensitivity
+"cat__crop_Peas, dry",0.007162812631577253,production_sensitivity
+num__tp_lag1,0.006227974314242601,production_sensitivity
+cat__crop_Lupins,0.004175676964223385,production_sensitivity
+num__gdp_per_capita_usd_lag1,0.004049694165587425,production_sensitivity
+num__water_stress_pct_lag1,0.0034568356350064278,production_sensitivity
+num__pev_lag1,0.0034443100448697805,production_sensitivity
+num__swvl1_lag1,0.0028856622520834208,production_sensitivity
+"cat__crop_Seed cotton, unginned",0.002765843877568841,production_sensitivity
+num__agri_withdrawal_bcm_lag1,0.002659362740814686,production_sensitivity
+cat__crop_Cantaloupes and other melons,0.0025495863519608974,production_sensitivity
+"cat__crop_Broad beans and horse beans, green",0.0016646971926093102,production_sensitivity
+"cat__crop_Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",0.0014421693049371243,production_sensitivity
+cat__crop_Artichokes,0.0012824279256165028,production_sensitivity
+"cat__crop_Broad beans and horse beans, dry",0.0011425651609897614,production_sensitivity
+"cat__crop_Chick peas, dry",0.0011411424493417144,production_sensitivity
+cat__crop_Strawberries,0.0010661514243111014,production_sensitivity
+"cat__crop_Lentils, dry",0.0009583121282048523,production_sensitivity
+"cat__crop_Mangoes, guavas and mangosteens",0.0009480142034590244,production_sensitivity
+"cat__crop_Other tropical fruits, n.e.c.",0.0006185401580296457,production_sensitivity
+cat__crop_Spinach,0.0005233270931057632,production_sensitivity
+cat__crop_Linseed,0.00044307144708000124,production_sensitivity
+cat__crop_Soya beans,0.0004322068998590112,production_sensitivity
+cat__crop_Sunflower seed,0.0004018790787085891,production_sensitivity
+"cat__crop_Onions and shallots, dry (excluding dehydrated)",0.00038346590008586645,production_sensitivity
+cat__crop_Olives,0.00035910282167606056,production_sensitivity
+cat__crop_Lettuce and chicory,0.0003559603064786643,production_sensitivity
+cat__crop_Sugar beet,0.00032472447492182255,production_sensitivity
+cat__crop_Rice,0.0002823182730935514,production_sensitivity
+cat__crop_Sweet potatoes,0.00016295768728014082,production_sensitivity
+cat__crop_Okra,0.0001570430031279102,production_sensitivity
+cat__crop_Pears,0.00015231952420435846,production_sensitivity
+cat__crop_Green garlic,0.0001396226289216429,production_sensitivity
+cat__crop_Rye,8.774043089943007e-05,production_sensitivity
+cat__crop_String beans,3.664933319669217e-05,production_sensitivity
+cat__crop_Cabbages,0.0,production_sensitivity
+cat__crop_Barley,0.0,production_sensitivity
+cat__crop_Bananas,0.0,production_sensitivity
+cat__crop_Apples,0.0,production_sensitivity
+"cat__crop_Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",0.0,production_sensitivity
+cat__crop_Apricots,0.0,production_sensitivity
+"cat__crop_Beans, dry",0.0,production_sensitivity
+"cat__crop_Jute, raw or retted",0.0,production_sensitivity
+"cat__crop_Groundnuts, excluding shelled",0.0,production_sensitivity
+cat__crop_Grapes,0.0,production_sensitivity
+cat__crop_Cauliflowers and broccoli,0.0,production_sensitivity
+"cat__crop_Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",0.0,production_sensitivity
+"cat__crop_Cow peas, dry",0.0,production_sensitivity
+cat__crop_Cucumbers and gherkins,0.0,production_sensitivity
+cat__crop_Carrots and turnips,0.0,production_sensitivity
+cat__crop_Other pulses n.e.c.,0.0,production_sensitivity
+"cat__crop_Other fruits, n.e.c.",0.0,production_sensitivity
+"cat__crop_Other citrus fruit, n.e.c.",0.0,production_sensitivity
+"cat__crop_Other beans, green",0.0,production_sensitivity
+cat__crop_Oranges,0.0,production_sensitivity
+cat__crop_Maize (corn),0.0,production_sensitivity
+cat__crop_Lemons and limes,0.0,production_sensitivity
+"cat__crop_Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",0.0,production_sensitivity
+cat__crop_Dates,0.0,production_sensitivity
+"cat__crop_Edible roots and tubers with high starch or inulin content, n.e.c., fresh",0.0,production_sensitivity
+cat__crop_Figs,0.0,production_sensitivity
+cat__crop_Eggplants (aubergines),0.0,production_sensitivity
+"cat__crop_Flax, raw or retted",0.0,production_sensitivity
+cat__crop_Plums and sloes,0.0,production_sensitivity
+cat__crop_Peaches and nectarines,0.0,production_sensitivity
+cat__crop_Other stone fruits,0.0,production_sensitivity
+cat__crop_Sesame seed,0.0,production_sensitivity
+cat__crop_Potatoes,0.0,production_sensitivity
+"cat__crop_Pumpkins, squash and gourds",0.0,production_sensitivity
+cat__crop_Quinces,0.0,production_sensitivity
+cat__crop_Pomelos and grapefruits,0.0,production_sensitivity
+"cat__crop_Other vegetables, fresh n.e.c.",0.0,production_sensitivity
+"cat__crop_Peas, green",0.0,production_sensitivity
+cat__crop_Sorghum,0.0,production_sensitivity
+cat__crop_Sugar cane,0.0,production_sensitivity
+"cat__crop_Tangerines, mandarins, clementines",0.0,production_sensitivity
+cat__crop_Taro,0.0,production_sensitivity
+cat__crop_Tomatoes,0.0,production_sensitivity
+cat__crop_Vetches,0.0,production_sensitivity
+"cat__crop_Walnuts, in shell",0.0,production_sensitivity
+cat__crop_Watermelons,0.0,production_sensitivity
+cat__crop_Wheat,0.0,production_sensitivity
+num__prod_dev3,0.034609150141477585,production_challenger
+num__area_mom1,0.015328260138630867,production_challenger
+num__prod_mom1,0.013443290255963802,production_challenger
+num__yield_mom1,0.011135781183838844,production_challenger
+num__log_p_lag1,0.010152977891266346,production_challenger
+"cat__crop_Peas, dry",0.00717490678653121,production_challenger
+cat__crop_Lupins,0.003282468765974045,production_challenger
+"cat__crop_Seed cotton, unginned",0.002210092032328248,production_challenger
+"cat__crop_Broad beans and horse beans, green",0.0020681533496826887,production_challenger
+"cat__crop_Broad beans and horse beans, dry",0.0019094296731054783,production_challenger
+cat__crop_Artichokes,0.0018703992245718837,production_challenger
+cat__crop_Cantaloupes and other melons,0.0014219009317457676,production_challenger
+cat__crop_Strawberries,0.0009476402774453163,production_challenger
+"cat__crop_Chick peas, dry",0.0009248932474292815,production_challenger
+"cat__crop_Lentils, dry",0.0008786559919826686,production_challenger
+"cat__crop_Mangoes, guavas and mangosteens",0.0006927183130756021,production_challenger
+cat__crop_Spinach,0.0005693950806744397,production_challenger
+cat__crop_Linseed,0.000528286793269217,production_challenger
+"cat__crop_Onions and shallots, dry (excluding dehydrated)",0.0004303334280848503,production_challenger
+"cat__crop_Other tropical fruits, n.e.c.",0.0003777589008677751,production_challenger
+"cat__crop_Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",0.00037329740007407963,production_challenger
+cat__crop_Okra,0.00030145025812089443,production_challenger
+cat__crop_Potatoes,0.0002854545309673995,production_challenger
+cat__crop_String beans,0.0002541860449127853,production_challenger
+cat__crop_Sweet potatoes,0.00022867646475788206,production_challenger
+cat__crop_Rye,0.00022431224351748824,production_challenger
+"cat__crop_Beans, dry",0.00020124846196267754,production_challenger
+cat__crop_Sunflower seed,0.00019318178237881511,production_challenger
+cat__crop_Sugar beet,0.00015356799121946096,production_challenger
+cat__crop_Cucumbers and gherkins,0.0001447327231289819,production_challenger
+cat__crop_Rice,0.00014152014045976102,production_challenger
+cat__crop_Pears,0.00013144528202246875,production_challenger
+cat__crop_Lettuce and chicory,0.00013098488852847368,production_challenger
+cat__crop_Sorghum,2.0006447812193073e-05,production_challenger
+cat__crop_Soya beans,1.950288424268365e-05,production_challenger
+cat__crop_Cabbages,1.447759223083267e-05,production_challenger
+"cat__crop_Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",0.0,production_challenger
+cat__crop_Barley,0.0,production_challenger
+cat__crop_Apples,0.0,production_challenger
+cat__crop_Apricots,0.0,production_challenger
+cat__crop_Bananas,0.0,production_challenger
+"cat__crop_Jute, raw or retted",0.0,production_challenger
+cat__crop_Cauliflowers and broccoli,0.0,production_challenger
+cat__crop_Carrots and turnips,0.0,production_challenger
+"cat__crop_Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",0.0,production_challenger
+"cat__crop_Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",0.0,production_challenger
+"cat__crop_Cow peas, dry",0.0,production_challenger
+cat__crop_Dates,0.0,production_challenger
+cat__crop_Other pulses n.e.c.,0.0,production_challenger
+"cat__crop_Other fruits, n.e.c.",0.0,production_challenger
+"cat__crop_Other citrus fruit, n.e.c.",0.0,production_challenger
+"cat__crop_Other beans, green",0.0,production_challenger
+cat__crop_Olives,0.0,production_challenger
+cat__crop_Oranges,0.0,production_challenger
+cat__crop_Lemons and limes,0.0,production_challenger
+cat__crop_Maize (corn),0.0,production_challenger
+"cat__crop_Edible roots and tubers with high starch or inulin content, n.e.c., fresh",0.0,production_challenger
+cat__crop_Eggplants (aubergines),0.0,production_challenger
+cat__crop_Figs,0.0,production_challenger
+"cat__crop_Flax, raw or retted",0.0,production_challenger
+cat__crop_Grapes,0.0,production_challenger
+cat__crop_Green garlic,0.0,production_challenger
+"cat__crop_Groundnuts, excluding shelled",0.0,production_challenger
+cat__crop_Other stone fruits,0.0,production_challenger
+cat__crop_Sesame seed,0.0,production_challenger
+cat__crop_Pomelos and grapefruits,0.0,production_challenger
+"cat__crop_Pumpkins, squash and gourds",0.0,production_challenger
+cat__crop_Quinces,0.0,production_challenger
+cat__crop_Peaches and nectarines,0.0,production_challenger
+"cat__crop_Other vegetables, fresh n.e.c.",0.0,production_challenger
+"cat__crop_Peas, green",0.0,production_challenger
+cat__crop_Plums and sloes,0.0,production_challenger
+cat__crop_Sugar cane,0.0,production_challenger
+"cat__crop_Tangerines, mandarins, clementines",0.0,production_challenger
+cat__crop_Taro,0.0,production_challenger
+cat__crop_Tomatoes,0.0,production_challenger
+cat__crop_Vetches,0.0,production_challenger
+"cat__crop_Walnuts, in shell",0.0,production_challenger
+cat__crop_Watermelons,0.0,production_challenger
+cat__crop_Wheat,0.0,production_challenger

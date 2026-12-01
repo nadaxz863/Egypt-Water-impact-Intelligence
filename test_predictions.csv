@@ -1,0 +1,1372 @@
+year,crop,actual,pred,model,split,task
+2021,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",372.54,377.706,persistence,test,yield
+2022,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",373.296,372.54,persistence,test,yield
+2023,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",371.532,373.296,persistence,test,yield
+2021,Apples,10759.014,9722.79,persistence,test,yield
+2022,Apples,10600.632,10759.014,persistence,test,yield
+2023,Apples,11272.086,10600.632,persistence,test,yield
+2021,Apricots,6111.42,7230.551999999999,persistence,test,yield
+2022,Apricots,5387.676,6111.42,persistence,test,yield
+2023,Apricots,6353.969999999999,5387.676,persistence,test,yield
+2021,Artichokes,11980.038,7892.429999999999,persistence,test,yield
+2022,Artichokes,11720.981999999998,11980.038,persistence,test,yield
+2023,Artichokes,11210.262,11720.981999999998,persistence,test,yield
+2021,Bananas,16034.466,18168.234,persistence,test,yield
+2022,Bananas,15569.862,16034.466,persistence,test,yield
+2023,Bananas,17556.924,15569.862,persistence,test,yield
+2021,Barley,1641.276,1586.256,persistence,test,yield
+2022,Barley,1754.004,1641.276,persistence,test,yield
+2023,Barley,1720.446,1754.004,persistence,test,yield
+2021,"Beans, dry",1450.596,1403.934,persistence,test,yield
+2022,"Beans, dry",1887.228,1450.596,persistence,test,yield
+2023,"Beans, dry",1461.264,1887.228,persistence,test,yield
+2021,"Broad beans and horse beans, dry",1882.314,2040.822,persistence,test,yield
+2022,"Broad beans and horse beans, dry",1498.896,1882.314,persistence,test,yield
+2023,"Broad beans and horse beans, dry",1461.264,1498.896,persistence,test,yield
+2021,"Broad beans and horse beans, green",5209.974,3918.306,persistence,test,yield
+2022,"Broad beans and horse beans, green",6893.081999999999,5209.974,persistence,test,yield
+2023,"Broad beans and horse beans, green",5779.62,6893.081999999999,persistence,test,yield
+2021,Cabbages,12426.161999999998,11988.228,persistence,test,yield
+2022,Cabbages,11697.924,12426.161999999998,persistence,test,yield
+2023,Cabbages,12061.938,11697.924,persistence,test,yield
+2021,Cantaloupes and other melons,9419.55,11471.502,persistence,test,yield
+2022,Cantaloupes and other melons,11032.476,9419.55,persistence,test,yield
+2023,Cantaloupes and other melons,11810.106,11032.476,persistence,test,yield
+2021,Carrots and turnips,11565.54,11636.268,persistence,test,yield
+2022,Carrots and turnips,11739.462,11565.54,persistence,test,yield
+2023,Carrots and turnips,11739.462,11739.462,persistence,test,yield
+2021,Cauliflowers and broccoli,11349.03,12135.69,persistence,test,yield
+2022,Cauliflowers and broccoli,9345.336,11349.03,persistence,test,yield
+2023,Cauliflowers and broccoli,11864.411999999998,9345.336,persistence,test,yield
+2021,"Chick peas, dry",1237.782,1509.984,persistence,test,yield
+2022,"Chick peas, dry",1267.308,1237.782,persistence,test,yield
+2023,"Chick peas, dry",1105.86,1267.308,persistence,test,yield
+2021,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1572.48,1562.526,persistence,test,yield
+2022,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1549.506,1572.48,persistence,test,yield
+2023,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1551.48,1549.506,persistence,test,yield
+2021,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7428.834,7708.469999999999,persistence,test,yield
+2022,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7723.59,7428.834,persistence,test,yield
+2023,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7873.824,7723.59,persistence,test,yield
+2021,"Cow peas, dry",1560.216,1540.77,persistence,test,yield
+2022,"Cow peas, dry",1566.39,1560.216,persistence,test,yield
+2023,"Cow peas, dry",1577.268,1566.39,persistence,test,yield
+2021,Cucumbers and gherkins,10496.64,8976.869999999999,persistence,test,yield
+2022,Cucumbers and gherkins,9934.134,10496.64,persistence,test,yield
+2023,Cucumbers and gherkins,10883.922,9934.134,persistence,test,yield
+2021,Dates,12126.03,14217.672,persistence,test,yield
+2022,Dates,10428.348,12126.03,persistence,test,yield
+2023,Dates,9140.544,10428.348,persistence,test,yield
+2021,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1983.072,1962.324,persistence,test,yield
+2022,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1950.06,1983.072,persistence,test,yield
+2023,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1965.138,1950.06,persistence,test,yield
+2021,Eggplants (aubergines),14052.318,11450.334,persistence,test,yield
+2022,Eggplants (aubergines),12619.236,14052.318,persistence,test,yield
+2023,Eggplants (aubergines),12304.866,12619.236,persistence,test,yield
+2021,Figs,2988.678,3518.0040000000004,persistence,test,yield
+2022,Figs,2885.106,2988.678,persistence,test,yield
+2023,Figs,2919.378,2885.106,persistence,test,yield
+2021,"Flax, raw or retted",380.31,376.824,persistence,test,yield
+2022,"Flax, raw or retted",377.16,380.31,persistence,test,yield
+2023,"Flax, raw or retted",376.026,377.16,persistence,test,yield
+2021,Grapes,7981.301999999999,6316.926,persistence,test,yield
+2022,Grapes,9602.88,7981.301999999999,persistence,test,yield
+2023,Grapes,9182.67,9602.88,persistence,test,yield
+2021,Green garlic,9991.548,8726.298,persistence,test,yield
+2022,Green garlic,10306.044,9991.548,persistence,test,yield
+2023,Green garlic,10934.532,10306.044,persistence,test,yield
+2021,"Groundnuts, excluding shelled",1516.62,1393.14,persistence,test,yield
+2022,"Groundnuts, excluding shelled",1482.096,1516.62,persistence,test,yield
+2023,"Groundnuts, excluding shelled",1580.418,1482.096,persistence,test,yield
+2021,"Jute, raw or retted",1066.548,1062.39,persistence,test,yield
+2022,"Jute, raw or retted",1071.336,1066.548,persistence,test,yield
+2023,"Jute, raw or retted",1074.318,1071.336,persistence,test,yield
+2021,Lemons and limes,8928.401999999998,9751.434,persistence,test,yield
+2022,Lemons and limes,8033.718000000001,8928.401999999998,persistence,test,yield
+2023,Lemons and limes,8100.33,8033.718000000001,persistence,test,yield
+2021,"Lentils, dry",1020.894,979.314,persistence,test,yield
+2022,"Lentils, dry",1003.884,1020.894,persistence,test,yield
+2023,"Lentils, dry",1071.8819999999998,1003.884,persistence,test,yield
+2021,Lettuce and chicory,8700.006,8854.062,persistence,test,yield
+2022,Lettuce and chicory,8311.59,8700.006,persistence,test,yield
+2023,Lettuce and chicory,8409.366,8311.59,persistence,test,yield
+2021,Linseed,564.564,1512.0,persistence,test,yield
+2022,Linseed,564.564,564.564,persistence,test,yield
+2023,Linseed,559.0619999999999,564.564,persistence,test,yield
+2021,Lupins,815.0519999999999,869.988,persistence,test,yield
+2022,Lupins,762.972,815.0519999999999,persistence,test,yield
+2023,Lupins,868.0139999999999,762.972,persistence,test,yield
+2021,Maize (corn),3287.592,3266.214,persistence,test,yield
+2022,Maize (corn),3153.486,3287.592,persistence,test,yield
+2023,Maize (corn),3201.87,3153.486,persistence,test,yield
+2021,"Mangoes, guavas and mangosteens",3119.886,4453.932,persistence,test,yield
+2022,"Mangoes, guavas and mangosteens",4461.03,3119.886,persistence,test,yield
+2023,"Mangoes, guavas and mangosteens",4827.06,4461.03,persistence,test,yield
+2021,Okra,6149.724,5968.788,persistence,test,yield
+2022,Okra,5076.035999999999,6149.724,persistence,test,yield
+2023,Okra,6398.07,5076.035999999999,persistence,test,yield
+2021,Olives,4095.168,4027.002,persistence,test,yield
+2022,Olives,3770.802,4095.168,persistence,test,yield
+2023,Olives,4265.982,3770.802,persistence,test,yield
+2021,"Onions and shallots, dry (excluding dehydrated)",14833.853999999998,14915.922,persistence,test,yield
+2022,"Onions and shallots, dry (excluding dehydrated)",15080.813999999998,14833.853999999998,persistence,test,yield
+2023,"Onions and shallots, dry (excluding dehydrated)",15098.118,15080.813999999998,persistence,test,yield
+2021,Oranges,9620.52,9249.996,persistence,test,yield
+2022,Oranges,9158.31,9620.52,persistence,test,yield
+2023,Oranges,9907.128,9158.31,persistence,test,yield
+2021,"Other beans, green",4432.176,4415.838,persistence,test,yield
+2022,"Other beans, green",4473.335999999999,4432.176,persistence,test,yield
+2023,"Other beans, green",4431.965999999999,4473.335999999999,persistence,test,yield
+2021,"Other citrus fruit, n.e.c.",5563.95,5584.572,persistence,test,yield
+2022,"Other citrus fruit, n.e.c.",5530.476,5563.95,persistence,test,yield
+2023,"Other citrus fruit, n.e.c.",5487.678,5530.476,persistence,test,yield
+2021,"Other fruits, n.e.c.",8937.138,8792.952,persistence,test,yield
+2022,"Other fruits, n.e.c.",8889.048,8937.138,persistence,test,yield
+2023,"Other fruits, n.e.c.",8919.498,8889.048,persistence,test,yield
+2021,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1156.1339999999998,1179.108,persistence,test,yield
+2022,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1155.672,1156.1339999999998,persistence,test,yield
+2023,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1054.452,1155.672,persistence,test,yield
+2021,Other pulses n.e.c.,934.962,938.07,persistence,test,yield
+2022,Other pulses n.e.c.,934.836,934.962,persistence,test,yield
+2023,Other pulses n.e.c.,935.928,934.836,persistence,test,yield
+2021,Other stone fruits,3209.556,3208.968,persistence,test,yield
+2022,Other stone fruits,3209.682,3209.556,persistence,test,yield
+2023,Other stone fruits,3209.388,3209.682,persistence,test,yield
+2021,"Other tropical fruits, n.e.c.",3306.8279999999995,3302.754,persistence,test,yield
+2022,"Other tropical fruits, n.e.c.",3307.668,3306.8279999999995,persistence,test,yield
+2023,"Other tropical fruits, n.e.c.",3309.474,3307.668,persistence,test,yield
+2021,"Other vegetables, fresh n.e.c.",2500.764,2385.5579999999995,persistence,test,yield
+2022,"Other vegetables, fresh n.e.c.",2508.156,2500.764,persistence,test,yield
+2023,"Other vegetables, fresh n.e.c.",2464.77,2508.156,persistence,test,yield
+2021,Peaches and nectarines,8999.088,7889.405999999999,persistence,test,yield
+2022,Peaches and nectarines,7276.794,8999.088,persistence,test,yield
+2023,Peaches and nectarines,6782.915999999999,7276.794,persistence,test,yield
+2021,Pears,6367.914,4865.237999999999,persistence,test,yield
+2022,Pears,5701.584,6367.914,persistence,test,yield
+2023,Pears,5996.045999999999,5701.584,persistence,test,yield
+2021,"Peas, dry",1220.268,1216.572,persistence,test,yield
+2022,"Peas, dry",1601.04,1220.268,persistence,test,yield
+2023,"Peas, dry",964.866,1601.04,persistence,test,yield
+2021,"Peas, green",4179.42,3345.93,persistence,test,yield
+2022,"Peas, green",2506.056,4179.42,persistence,test,yield
+2023,"Peas, green",4261.487999999999,2506.056,persistence,test,yield
+2021,Plums and sloes,6824.874,5221.314,persistence,test,yield
+2022,Plums and sloes,5460.0,6824.874,persistence,test,yield
+2023,Plums and sloes,6031.242,5460.0,persistence,test,yield
+2021,Pomelos and grapefruits,5886.258,6124.986,persistence,test,yield
+2022,Pomelos and grapefruits,6320.664,5886.258,persistence,test,yield
+2023,Pomelos and grapefruits,6720.0,6320.664,persistence,test,yield
+2021,Potatoes,12479.166,10340.526,persistence,test,yield
+2022,Potatoes,12324.144,12479.166,persistence,test,yield
+2023,Potatoes,13203.54,12324.144,persistence,test,yield
+2021,"Pumpkins, squash and gourds",8543.052,9058.896,persistence,test,yield
+2022,"Pumpkins, squash and gourds",9126.096,8543.052,persistence,test,yield
+2023,"Pumpkins, squash and gourds",7879.41,9126.096,persistence,test,yield
+2021,Quinces,3032.526,3037.566,persistence,test,yield
+2022,Quinces,2989.014,3032.526,persistence,test,yield
+2023,Quinces,2957.304,2989.014,persistence,test,yield
+2021,Rice,3837.75,4040.526,persistence,test,yield
+2022,Rice,3740.016,3837.75,persistence,test,yield
+2023,Rice,3844.218,3740.016,persistence,test,yield
+2021,Rye,839.496,839.7059999999999,persistence,test,yield
+2022,Rye,839.2019999999999,839.496,persistence,test,yield
+2023,Rye,839.0759999999999,839.2019999999999,persistence,test,yield
+2021,"Seed cotton, unginned",1282.512,873.6419999999999,persistence,test,yield
+2022,"Seed cotton, unginned",1287.342,1282.512,persistence,test,yield
+2023,"Seed cotton, unginned",1272.6,1287.342,persistence,test,yield
+2021,Sesame seed,578.2139999999999,570.528,persistence,test,yield
+2022,Sesame seed,537.684,578.2139999999999,persistence,test,yield
+2023,Sesame seed,444.612,537.684,persistence,test,yield
+2021,Sorghum,2210.922,2076.732,persistence,test,yield
+2022,Sorghum,2107.3920000000003,2210.922,persistence,test,yield
+2023,Sorghum,2166.192,2107.3920000000003,persistence,test,yield
+2021,Soya beans,1275.204,1211.784,persistence,test,yield
+2022,Soya beans,1321.866,1275.204,persistence,test,yield
+2023,Soya beans,1245.258,1321.866,persistence,test,yield
+2021,Spinach,7067.634,6268.668,persistence,test,yield
+2022,Spinach,6402.396,7067.634,persistence,test,yield
+2023,Spinach,7217.574,6402.396,persistence,test,yield
+2021,Strawberries,16239.762,15549.911999999998,persistence,test,yield
+2022,Strawberries,15043.853999999998,16239.762,persistence,test,yield
+2023,Strawberries,15140.58,15043.853999999998,persistence,test,yield
+2021,String beans,2900.856,2901.192,persistence,test,yield
+2022,String beans,2901.15,2900.856,persistence,test,yield
+2023,String beans,2901.066,2901.15,persistence,test,yield
+2021,Sugar beet,20782.692,30582.216,persistence,test,yield
+2022,Sugar beet,20955.564,20782.692,persistence,test,yield
+2023,Sugar beet,21336.966,20955.564,persistence,test,yield
+2021,Sugar cane,46594.212,30609.474,persistence,test,yield
+2022,Sugar cane,46687.578,46594.212,persistence,test,yield
+2023,Sugar cane,45069.948,46687.578,persistence,test,yield
+2021,Sunflower seed,1010.898,1140.5939999999998,persistence,test,yield
+2022,Sunflower seed,1053.318,1010.898,persistence,test,yield
+2023,Sunflower seed,1397.508,1053.318,persistence,test,yield
+2021,Sweet potatoes,14795.424,11615.814,persistence,test,yield
+2022,Sweet potatoes,14491.596,14795.424,persistence,test,yield
+2023,Sweet potatoes,15984.612,14491.596,persistence,test,yield
+2021,"Tangerines, mandarins, clementines",9188.802,9163.854,persistence,test,yield
+2022,"Tangerines, mandarins, clementines",9168.474,9188.802,persistence,test,yield
+2023,"Tangerines, mandarins, clementines",9864.161999999998,9168.474,persistence,test,yield
+2021,Taro,14255.808,15461.796,persistence,test,yield
+2022,Taro,13477.464,14255.808,persistence,test,yield
+2023,Taro,14692.356000000002,13477.464,persistence,test,yield
+2021,Tomatoes,17895.233999999997,17082.072,persistence,test,yield
+2022,Tomatoes,16958.466,17895.233999999997,persistence,test,yield
+2023,Tomatoes,18017.454,16958.466,persistence,test,yield
+2021,Vetches,1255.6319999999998,1276.464,persistence,test,yield
+2022,Vetches,1273.1039999999998,1255.6319999999998,persistence,test,yield
+2023,Vetches,1273.44,1273.1039999999998,persistence,test,yield
+2021,"Walnuts, in shell",2186.31,2187.528,persistence,test,yield
+2022,"Walnuts, in shell",2184.63,2186.31,persistence,test,yield
+2023,"Walnuts, in shell",2183.6220000000003,2184.63,persistence,test,yield
+2021,Watermelons,13664.364,11607.834,persistence,test,yield
+2022,Watermelons,14051.183999999996,13664.364,persistence,test,yield
+2023,Watermelons,14053.074,14051.183999999996,persistence,test,yield
+2021,Wheat,2877.21,2673.846,persistence,test,yield
+2022,Wheat,2813.538,2877.21,persistence,test,yield
+2023,Wheat,2846.298,2813.538,persistence,test,yield
+2021,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",372.54,383.9106685771912,ridge|A_history,test,yield
+2022,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",373.296,380.31550804057423,ridge|A_history,test,yield
+2023,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",371.532,380.6448815521263,ridge|A_history,test,yield
+2021,Apples,10759.014,9984.010426371671,ridge|A_history,test,yield
+2022,Apples,10600.632,10696.578141645972,ridge|A_history,test,yield
+2023,Apples,11272.086,10535.131338954421,ridge|A_history,test,yield
+2021,Apricots,6111.42,7164.718515451915,ridge|A_history,test,yield
+2022,Apricots,5387.676,6387.819186637177,ridge|A_history,test,yield
+2023,Apricots,6353.969999999999,5763.369806777054,ridge|A_history,test,yield
+2021,Artichokes,11980.038,7860.763351669156,ridge|A_history,test,yield
+2022,Artichokes,11720.981999999998,10852.7991715958,ridge|A_history,test,yield
+2023,Artichokes,11210.262,11000.783940421272,ridge|A_history,test,yield
+2021,Bananas,16034.466,18198.62556346276,ridge|A_history,test,yield
+2022,Bananas,15569.862,16569.299020223145,ridge|A_history,test,yield
+2023,Bananas,17556.924,16015.673137927508,ridge|A_history,test,yield
+2021,Barley,1641.276,1593.4620863984642,ridge|A_history,test,yield
+2022,Barley,1754.004,1637.427863994578,ridge|A_history,test,yield
+2023,Barley,1720.446,1731.9358000854738,ridge|A_history,test,yield
+2021,"Beans, dry",1450.596,1654.8133208662696,ridge|A_history,test,yield
+2022,"Beans, dry",1887.228,1580.8082881440282,ridge|A_history,test,yield
+2023,"Beans, dry",1461.264,1791.8996159798578,ridge|A_history,test,yield
+2021,"Broad beans and horse beans, dry",1882.314,1943.1974440337294,ridge|A_history,test,yield
+2022,"Broad beans and horse beans, dry",1498.896,1905.400396868544,ridge|A_history,test,yield
+2023,"Broad beans and horse beans, dry",1461.264,1655.7546859388262,ridge|A_history,test,yield
+2021,"Broad beans and horse beans, green",5209.974,3891.953720855326,ridge|A_history,test,yield
+2022,"Broad beans and horse beans, green",6893.081999999999,4791.012843768738,ridge|A_history,test,yield
+2023,"Broad beans and horse beans, green",5779.62,6000.479695901444,ridge|A_history,test,yield
+2021,Cabbages,12426.161999999998,12055.113333473611,ridge|A_history,test,yield
+2022,Cabbages,11697.924,12341.544018916842,ridge|A_history,test,yield
+2023,Cabbages,12061.938,11759.973904453893,ridge|A_history,test,yield
+2021,Cantaloupes and other melons,9419.55,11476.680318916378,ridge|A_history,test,yield
+2022,Cantaloupes and other melons,11032.476,10109.145978728297,ridge|A_history,test,yield
+2023,Cantaloupes and other melons,11810.106,11091.335550795206,ridge|A_history,test,yield
+2021,Carrots and turnips,11565.54,12059.871426751582,ridge|A_history,test,yield
+2022,Carrots and turnips,11739.462,11841.59655183711,ridge|A_history,test,yield
+2023,Carrots and turnips,11739.462,11706.355891158242,ridge|A_history,test,yield
+2021,Cauliflowers and broccoli,11349.03,12063.341145419661,ridge|A_history,test,yield
+2022,Cauliflowers and broccoli,9345.336,11512.65005922895,ridge|A_history,test,yield
+2023,Cauliflowers and broccoli,11864.411999999998,10019.270599495983,ridge|A_history,test,yield
+2021,"Chick peas, dry",1237.782,1434.40272331623,ridge|A_history,test,yield
+2022,"Chick peas, dry",1267.308,1239.0646806072498,ridge|A_history,test,yield
+2023,"Chick peas, dry",1105.86,1357.8902803551548,ridge|A_history,test,yield
+2021,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1572.48,1582.4016321764038,ridge|A_history,test,yield
+2022,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1549.506,1591.8011141677507,ridge|A_history,test,yield
+2023,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1551.48,1576.1334541590215,ridge|A_history,test,yield
+2021,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7428.834,7844.473765728508,ridge|A_history,test,yield
+2022,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7723.59,7574.281700641395,ridge|A_history,test,yield
+2023,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7873.824,7769.342753209022,ridge|A_history,test,yield
+2021,"Cow peas, dry",1560.216,1580.285294908874,ridge|A_history,test,yield
+2022,"Cow peas, dry",1566.39,1598.4952267920175,ridge|A_history,test,yield
+2023,"Cow peas, dry",1577.268,1606.9614498423398,ridge|A_history,test,yield
+2021,Cucumbers and gherkins,10496.64,9044.769338996088,ridge|A_history,test,yield
+2022,Cucumbers and gherkins,9934.134,10142.285273067475,ridge|A_history,test,yield
+2023,Cucumbers and gherkins,10883.922,9839.90831976699,ridge|A_history,test,yield
+2021,Dates,12126.03,13982.197503234776,ridge|A_history,test,yield
+2022,Dates,10428.348,12489.738512168606,ridge|A_history,test,yield
+2023,Dates,9140.544,11107.666827236939,ridge|A_history,test,yield
+2021,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1983.072,1950.1805401228228,ridge|A_history,test,yield
+2022,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1950.06,1967.876828014274,ridge|A_history,test,yield
+2023,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1965.138,1954.2847893929068,ridge|A_history,test,yield
+2021,Eggplants (aubergines),14052.318,11460.074131068175,ridge|A_history,test,yield
+2022,Eggplants (aubergines),12619.236,13382.018466646912,ridge|A_history,test,yield
+2023,Eggplants (aubergines),12304.866,12635.990388814496,ridge|A_history,test,yield
+2021,Figs,2988.678,3467.3357106654703,ridge|A_history,test,yield
+2022,Figs,2885.106,3096.4774033047015,ridge|A_history,test,yield
+2023,Figs,2919.378,3006.997309656171,ridge|A_history,test,yield
+2021,"Flax, raw or retted",380.31,384.33625352277915,ridge|A_history,test,yield
+2022,"Flax, raw or retted",377.16,384.607832832256,ridge|A_history,test,yield
+2023,"Flax, raw or retted",376.026,382.97308445613356,ridge|A_history,test,yield
+2021,Grapes,7981.301999999999,6968.252771119344,ridge|A_history,test,yield
+2022,Grapes,9602.88,8016.714255779137,ridge|A_history,test,yield
+2023,Grapes,9182.67,8824.202555601016,ridge|A_history,test,yield
+2021,Green garlic,9991.548,8677.015583725239,ridge|A_history,test,yield
+2022,Green garlic,10306.044,9629.8954628154,ridge|A_history,test,yield
+2023,Green garlic,10934.532,9956.918454921732,ridge|A_history,test,yield
+2021,"Groundnuts, excluding shelled",1516.62,1421.9548182965632,ridge|A_history,test,yield
+2022,"Groundnuts, excluding shelled",1482.096,1499.0606722772507,ridge|A_history,test,yield
+2023,"Groundnuts, excluding shelled",1580.418,1482.323607844963,ridge|A_history,test,yield
+2021,"Jute, raw or retted",1066.548,1074.6441556092504,ridge|A_history,test,yield
+2022,"Jute, raw or retted",1071.336,1078.3440696690743,ridge|A_history,test,yield
+2023,"Jute, raw or retted",1074.318,1082.5414803216709,ridge|A_history,test,yield
+2021,Lemons and limes,8928.401999999998,9806.439477085789,ridge|A_history,test,yield
+2022,Lemons and limes,8033.718000000001,9146.017520879624,ridge|A_history,test,yield
+2023,Lemons and limes,8100.33,8361.545116180063,ridge|A_history,test,yield
+2021,"Lentils, dry",1020.894,1004.9784391122153,ridge|A_history,test,yield
+2022,"Lentils, dry",1003.884,1014.916185020967,ridge|A_history,test,yield
+2023,"Lentils, dry",1071.8819999999998,1017.1605183424565,ridge|A_history,test,yield
+2021,Lettuce and chicory,8700.006,8631.202993768338,ridge|A_history,test,yield
+2022,Lettuce and chicory,8311.59,8538.998368240407,ridge|A_history,test,yield
+2023,Lettuce and chicory,8409.366,8324.559205330102,ridge|A_history,test,yield
+2021,Linseed,564.564,1590.6537516411595,ridge|A_history,test,yield
+2022,Linseed,564.564,785.5066161893413,ridge|A_history,test,yield
+2023,Linseed,559.0619999999999,741.8602366000313,ridge|A_history,test,yield
+2021,Lupins,815.0519999999999,876.9023288900295,ridge|A_history,test,yield
+2022,Lupins,762.972,842.5495301306166,ridge|A_history,test,yield
+2023,Lupins,868.0139999999999,803.9041049712222,ridge|A_history,test,yield
+2021,Maize (corn),3287.592,3146.2929596989816,ridge|A_history,test,yield
+2022,Maize (corn),3153.486,3081.6077200726,ridge|A_history,test,yield
+2023,Maize (corn),3201.87,3177.624590052079,ridge|A_history,test,yield
+2021,"Mangoes, guavas and mangosteens",3119.886,4537.4609981371495,ridge|A_history,test,yield
+2022,"Mangoes, guavas and mangosteens",4461.03,3489.8961130723233,ridge|A_history,test,yield
+2023,"Mangoes, guavas and mangosteens",4827.06,4391.558902981071,ridge|A_history,test,yield
+2021,Okra,6149.724,6100.527098352884,ridge|A_history,test,yield
+2022,Okra,5076.035999999999,6147.466904981772,ridge|A_history,test,yield
+2023,Okra,6398.07,5337.987598477971,ridge|A_history,test,yield
+2021,Olives,4095.168,4263.909675185293,ridge|A_history,test,yield
+2022,Olives,3770.802,4149.677805090511,ridge|A_history,test,yield
+2023,Olives,4265.982,3912.716949157708,ridge|A_history,test,yield
+2021,"Onions and shallots, dry (excluding dehydrated)",14833.853999999998,15011.797469708685,ridge|A_history,test,yield
+2022,"Onions and shallots, dry (excluding dehydrated)",15080.813999999998,14955.379240369259,ridge|A_history,test,yield
+2023,"Onions and shallots, dry (excluding dehydrated)",15098.118,15091.38898767738,ridge|A_history,test,yield
+2021,Oranges,9620.52,9583.589145011878,ridge|A_history,test,yield
+2022,Oranges,9158.31,9721.078954819863,ridge|A_history,test,yield
+2023,Oranges,9907.128,9232.393383264653,ridge|A_history,test,yield
+2021,"Other beans, green",4432.176,4422.917000891768,ridge|A_history,test,yield
+2022,"Other beans, green",4473.335999999999,4438.542890968732,ridge|A_history,test,yield
+2023,"Other beans, green",4431.965999999999,4469.926791597675,ridge|A_history,test,yield
+2021,"Other citrus fruit, n.e.c.",5563.95,5573.790323704092,ridge|A_history,test,yield
+2022,"Other citrus fruit, n.e.c.",5530.476,5544.025566781332,ridge|A_history,test,yield
+2023,"Other citrus fruit, n.e.c.",5487.678,5512.9275787567385,ridge|A_history,test,yield
+2021,"Other fruits, n.e.c.",8937.138,8936.937945327947,ridge|A_history,test,yield
+2022,"Other fruits, n.e.c.",8889.048,9052.622719982191,ridge|A_history,test,yield
+2023,"Other fruits, n.e.c.",8919.498,9029.856542234853,ridge|A_history,test,yield
+2021,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1156.1339999999998,1184.4244857456931,ridge|A_history,test,yield
+2022,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1155.672,1169.2370303518107,ridge|A_history,test,yield
+2023,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1054.452,1169.7409121319133,ridge|A_history,test,yield
+2021,Other pulses n.e.c.,934.962,950.4647851120457,ridge|A_history,test,yield
+2022,Other pulses n.e.c.,934.836,948.1223894692524,ridge|A_history,test,yield
+2023,Other pulses n.e.c.,935.928,948.8625906966219,ridge|A_history,test,yield
+2021,Other stone fruits,3209.556,3219.4180481118024,ridge|A_history,test,yield
+2022,Other stone fruits,3209.682,3219.2783527780766,ridge|A_history,test,yield
+2023,Other stone fruits,3209.388,3219.6908102591374,ridge|A_history,test,yield
+2021,"Other tropical fruits, n.e.c.",3306.8279999999995,3312.8488053367387,ridge|A_history,test,yield
+2022,"Other tropical fruits, n.e.c.",3307.668,3316.4476591183275,ridge|A_history,test,yield
+2023,"Other tropical fruits, n.e.c.",3309.474,3315.778871318494,ridge|A_history,test,yield
+2021,"Other vegetables, fresh n.e.c.",2500.764,2358.8287852137373,ridge|A_history,test,yield
+2022,"Other vegetables, fresh n.e.c.",2508.156,2435.515472909618,ridge|A_history,test,yield
+2023,"Other vegetables, fresh n.e.c.",2464.77,2445.5199562519074,ridge|A_history,test,yield
+2021,Peaches and nectarines,8999.088,8328.532538280553,ridge|A_history,test,yield
+2022,Peaches and nectarines,7276.794,9097.531515621115,ridge|A_history,test,yield
+2023,Peaches and nectarines,6782.915999999999,7741.193987458539,ridge|A_history,test,yield
+2021,Pears,6367.914,5135.150100404248,ridge|A_history,test,yield
+2022,Pears,5701.584,6134.7384691276475,ridge|A_history,test,yield
+2023,Pears,5996.045999999999,5619.886911321698,ridge|A_history,test,yield
+2021,"Peas, dry",1220.268,1251.4873963321618,ridge|A_history,test,yield
+2022,"Peas, dry",1601.04,1245.0385297757125,ridge|A_history,test,yield
+2023,"Peas, dry",964.866,1539.188253257973,ridge|A_history,test,yield
+2021,"Peas, green",4179.42,3344.5839189621393,ridge|A_history,test,yield
+2022,"Peas, green",2506.056,3932.9272629911557,ridge|A_history,test,yield
+2023,"Peas, green",4261.487999999999,2760.8660005802503,ridge|A_history,test,yield
+2021,Plums and sloes,6824.874,5246.240067107626,ridge|A_history,test,yield
+2022,Plums and sloes,5460.0,6472.562655702629,ridge|A_history,test,yield
+2023,Plums and sloes,6031.242,5535.852664890197,ridge|A_history,test,yield
+2021,Pomelos and grapefruits,5886.258,6013.165007765346,ridge|A_history,test,yield
+2022,Pomelos and grapefruits,6320.664,6011.075237057562,ridge|A_history,test,yield
+2023,Pomelos and grapefruits,6720.0,6198.753750548049,ridge|A_history,test,yield
+2021,Potatoes,12479.166,10831.567560757148,ridge|A_history,test,yield
+2022,Potatoes,12324.144,12226.037805099397,ridge|A_history,test,yield
+2023,Potatoes,13203.54,12004.560496142392,ridge|A_history,test,yield
+2021,"Pumpkins, squash and gourds",8543.052,9042.927459983688,ridge|A_history,test,yield
+2022,"Pumpkins, squash and gourds",9126.096,8601.56955164778,ridge|A_history,test,yield
+2023,"Pumpkins, squash and gourds",7879.41,9208.229530984376,ridge|A_history,test,yield
+2021,Quinces,3032.526,3032.581400376577,ridge|A_history,test,yield
+2022,Quinces,2989.014,3018.592568617141,ridge|A_history,test,yield
+2023,Quinces,2957.304,2982.1412644595416,ridge|A_history,test,yield
+2021,Rice,3837.75,3947.162222433257,ridge|A_history,test,yield
+2022,Rice,3740.016,3835.7485617821567,ridge|A_history,test,yield
+2023,Rice,3844.218,3808.4257962099573,ridge|A_history,test,yield
+2021,Rye,839.496,848.3363316966836,ridge|A_history,test,yield
+2022,Rye,839.2019999999999,848.1792667210153,ridge|A_history,test,yield
+2023,Rye,839.0759999999999,847.8585500361905,ridge|A_history,test,yield
+2021,"Seed cotton, unginned",1282.512,957.6892498490679,ridge|A_history,test,yield
+2022,"Seed cotton, unginned",1287.342,1234.662807114615,ridge|A_history,test,yield
+2023,"Seed cotton, unginned",1272.6,1219.259416094752,ridge|A_history,test,yield
+2021,Sesame seed,578.2139999999999,570.6036436397493,ridge|A_history,test,yield
+2022,Sesame seed,537.684,576.7870920576745,ridge|A_history,test,yield
+2023,Sesame seed,444.612,555.8818159223562,ridge|A_history,test,yield
+2021,Sorghum,2210.922,2093.539490992906,ridge|A_history,test,yield
+2022,Sorghum,2107.3920000000003,2177.468032535616,ridge|A_history,test,yield
+2023,Sorghum,2166.192,2114.0716198011633,ridge|A_history,test,yield
+2021,Soya beans,1275.204,1225.7601828617355,ridge|A_history,test,yield
+2022,Soya beans,1321.866,1277.722170804339,ridge|A_history,test,yield
+2023,Soya beans,1245.258,1316.205171762142,ridge|A_history,test,yield
+2021,Spinach,7067.634,6303.322206043569,ridge|A_history,test,yield
+2022,Spinach,6402.396,6808.725670380228,ridge|A_history,test,yield
+2023,Spinach,7217.574,6318.958949636619,ridge|A_history,test,yield
+2021,Strawberries,16239.762,15719.905269610845,ridge|A_history,test,yield
+2022,Strawberries,15043.853999999998,16261.408363435452,ridge|A_history,test,yield
+2023,Strawberries,15140.58,15319.003611566866,ridge|A_history,test,yield
+2021,String beans,2900.856,2919.3901086663095,ridge|A_history,test,yield
+2022,String beans,2901.15,2919.6864599640194,ridge|A_history,test,yield
+2023,String beans,2901.066,2919.8446696869682,ridge|A_history,test,yield
+2021,Sugar beet,20782.692,27939.17578623139,ridge|A_history,test,yield
+2022,Sugar beet,20955.564,21817.085583215652,ridge|A_history,test,yield
+2023,Sugar beet,21336.966,22554.04369414823,ridge|A_history,test,yield
+2021,Sugar cane,46594.212,33798.674812012825,ridge|A_history,test,yield
+2022,Sugar cane,46687.578,43966.08270701775,ridge|A_history,test,yield
+2023,Sugar cane,45069.948,42714.857064277596,ridge|A_history,test,yield
+2021,Sunflower seed,1010.898,1166.5223398611508,ridge|A_history,test,yield
+2022,Sunflower seed,1053.318,1060.277542908128,ridge|A_history,test,yield
+2023,Sunflower seed,1397.508,1090.8471074620732,ridge|A_history,test,yield
+2021,Sweet potatoes,14795.424,12060.817739130334,ridge|A_history,test,yield
+2022,Sweet potatoes,14491.596,14258.053216288963,ridge|A_history,test,yield
+2023,Sweet potatoes,15984.612,13871.990784243804,ridge|A_history,test,yield
+2021,"Tangerines, mandarins, clementines",9188.802,9170.534849466707,ridge|A_history,test,yield
+2022,"Tangerines, mandarins, clementines",9168.474,9248.338626587269,ridge|A_history,test,yield
+2023,"Tangerines, mandarins, clementines",9864.161999999998,9275.237210647663,ridge|A_history,test,yield
+2021,Taro,14255.808,15623.002494884679,ridge|A_history,test,yield
+2022,Taro,13477.464,14766.65771601755,ridge|A_history,test,yield
+2023,Taro,14692.356000000002,14129.300370160285,ridge|A_history,test,yield
+2021,Tomatoes,17895.233999999997,16876.440854390155,ridge|A_history,test,yield
+2022,Tomatoes,16958.466,17552.72564059858,ridge|A_history,test,yield
+2023,Tomatoes,18017.454,17060.115036094965,ridge|A_history,test,yield
+2021,Vetches,1255.6319999999998,1294.8499057494835,ridge|A_history,test,yield
+2022,Vetches,1273.1039999999998,1282.71592282212,ridge|A_history,test,yield
+2023,Vetches,1273.44,1296.5421934757035,ridge|A_history,test,yield
+2021,"Walnuts, in shell",2186.31,2196.4544834052044,ridge|A_history,test,yield
+2022,"Walnuts, in shell",2184.63,2195.4946602949954,ridge|A_history,test,yield
+2023,"Walnuts, in shell",2183.6220000000003,2194.3283272366716,ridge|A_history,test,yield
+2021,Watermelons,13664.364,12164.945926455872,ridge|A_history,test,yield
+2022,Watermelons,14051.183999999996,13525.277227494571,ridge|A_history,test,yield
+2023,Watermelons,14053.074,13648.054810441747,ridge|A_history,test,yield
+2021,Wheat,2877.21,2685.522025820028,ridge|A_history,test,yield
+2022,Wheat,2813.538,2844.131359867377,ridge|A_history,test,yield
+2023,Wheat,2846.298,2804.2710029646873,ridge|A_history,test,yield
+2021,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",372.54,380.32232928424594,random_forest|B_history_plus_context,test,yield
+2022,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",373.296,376.4013160760068,random_forest|B_history_plus_context,test,yield
+2023,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",371.532,376.76456667259214,random_forest|B_history_plus_context,test,yield
+2021,Apples,10759.014,9979.290525835919,random_forest|B_history_plus_context,test,yield
+2022,Apples,10600.632,10503.494259151335,random_forest|B_history_plus_context,test,yield
+2023,Apples,11272.086,10473.394476423044,random_forest|B_history_plus_context,test,yield
+2021,Apricots,6111.42,7116.729943581023,random_forest|B_history_plus_context,test,yield
+2022,Apricots,5387.676,6503.895238125673,random_forest|B_history_plus_context,test,yield
+2023,Apricots,6353.969999999999,5852.366042805994,random_forest|B_history_plus_context,test,yield
+2021,Artichokes,11980.038,7804.058325432922,random_forest|B_history_plus_context,test,yield
+2022,Artichokes,11720.981999999998,11532.116674835603,random_forest|B_history_plus_context,test,yield
+2023,Artichokes,11210.262,11764.962977595831,random_forest|B_history_plus_context,test,yield
+2021,Bananas,16034.466,17682.377261553625,random_forest|B_history_plus_context,test,yield
+2022,Bananas,15569.862,16594.441754849897,random_forest|B_history_plus_context,test,yield
+2023,Bananas,17556.924,15474.897606910696,random_forest|B_history_plus_context,test,yield
+2021,Barley,1641.276,1525.682174319875,random_forest|B_history_plus_context,test,yield
+2022,Barley,1754.004,1593.4828475615805,random_forest|B_history_plus_context,test,yield
+2023,Barley,1720.446,1731.0601169346683,random_forest|B_history_plus_context,test,yield
+2021,"Beans, dry",1450.596,1779.3408068572057,random_forest|B_history_plus_context,test,yield
+2022,"Beans, dry",1887.228,1593.8699574822026,random_forest|B_history_plus_context,test,yield
+2023,"Beans, dry",1461.264,1862.81597445802,random_forest|B_history_plus_context,test,yield
+2021,"Broad beans and horse beans, dry",1882.314,1981.8916666595578,random_forest|B_history_plus_context,test,yield
+2022,"Broad beans and horse beans, dry",1498.896,1902.5462762789298,random_forest|B_history_plus_context,test,yield
+2023,"Broad beans and horse beans, dry",1461.264,1676.041452165758,random_forest|B_history_plus_context,test,yield
+2021,"Broad beans and horse beans, green",5209.974,3859.0492044218513,random_forest|B_history_plus_context,test,yield
+2022,"Broad beans and horse beans, green",6893.081999999999,4922.241679615379,random_forest|B_history_plus_context,test,yield
+2023,"Broad beans and horse beans, green",5779.62,6512.997402731367,random_forest|B_history_plus_context,test,yield
+2021,Cabbages,12426.161999999998,11472.226054027236,random_forest|B_history_plus_context,test,yield
+2022,Cabbages,11697.924,12213.247453669845,random_forest|B_history_plus_context,test,yield
+2023,Cabbages,12061.938,11904.011918814493,random_forest|B_history_plus_context,test,yield
+2021,Cantaloupes and other melons,9419.55,11265.277098012315,random_forest|B_history_plus_context,test,yield
+2022,Cantaloupes and other melons,11032.476,10184.257577233182,random_forest|B_history_plus_context,test,yield
+2023,Cantaloupes and other melons,11810.106,10538.900326029387,random_forest|B_history_plus_context,test,yield
+2021,Carrots and turnips,11565.54,12121.811877349177,random_forest|B_history_plus_context,test,yield
+2022,Carrots and turnips,11739.462,11618.132910320666,random_forest|B_history_plus_context,test,yield
+2023,Carrots and turnips,11739.462,12128.757415954722,random_forest|B_history_plus_context,test,yield
+2021,Cauliflowers and broccoli,11349.03,11816.421367445217,random_forest|B_history_plus_context,test,yield
+2022,Cauliflowers and broccoli,9345.336,11094.019439293714,random_forest|B_history_plus_context,test,yield
+2023,Cauliflowers and broccoli,11864.411999999998,10234.03889753587,random_forest|B_history_plus_context,test,yield
+2021,"Chick peas, dry",1237.782,1518.0242519802364,random_forest|B_history_plus_context,test,yield
+2022,"Chick peas, dry",1267.308,1318.0721286527346,random_forest|B_history_plus_context,test,yield
+2023,"Chick peas, dry",1105.86,1292.851092143121,random_forest|B_history_plus_context,test,yield
+2021,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1572.48,1567.2950918101567,random_forest|B_history_plus_context,test,yield
+2022,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1549.506,1579.6349462622206,random_forest|B_history_plus_context,test,yield
+2023,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",1551.48,1543.6907411044533,random_forest|B_history_plus_context,test,yield
+2021,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7428.834,7605.534295911556,random_forest|B_history_plus_context,test,yield
+2022,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7723.59,7466.599466122538,random_forest|B_history_plus_context,test,yield
+2023,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",7873.824,7731.543275768931,random_forest|B_history_plus_context,test,yield
+2021,"Cow peas, dry",1560.216,1541.8551648464409,random_forest|B_history_plus_context,test,yield
+2022,"Cow peas, dry",1566.39,1566.5892882395704,random_forest|B_history_plus_context,test,yield
+2023,"Cow peas, dry",1577.268,1577.232144630353,random_forest|B_history_plus_context,test,yield
+2021,Cucumbers and gherkins,10496.64,8922.401306534131,random_forest|B_history_plus_context,test,yield
+2022,Cucumbers and gherkins,9934.134,10370.265230915338,random_forest|B_history_plus_context,test,yield
+2023,Cucumbers and gherkins,10883.922,10051.242756290147,random_forest|B_history_plus_context,test,yield
+2021,Dates,12126.03,13734.826952918234,random_forest|B_history_plus_context,test,yield
+2022,Dates,10428.348,12786.873248756714,random_forest|B_history_plus_context,test,yield
+2023,Dates,9140.544,11473.592895281008,random_forest|B_history_plus_context,test,yield
+2021,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1983.072,1932.2716182444144,random_forest|B_history_plus_context,test,yield
+2022,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1950.06,1977.4510160518594,random_forest|B_history_plus_context,test,yield
+2023,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",1965.138,1939.7821700477523,random_forest|B_history_plus_context,test,yield
+2021,Eggplants (aubergines),14052.318,10868.70494411587,random_forest|B_history_plus_context,test,yield
+2022,Eggplants (aubergines),12619.236,13322.198703310738,random_forest|B_history_plus_context,test,yield
+2023,Eggplants (aubergines),12304.866,13577.59238336628,random_forest|B_history_plus_context,test,yield
+2021,Figs,2988.678,3496.263332017366,random_forest|B_history_plus_context,test,yield
+2022,Figs,2885.106,3232.114861630208,random_forest|B_history_plus_context,test,yield
+2023,Figs,2919.378,2949.793952069375,random_forest|B_history_plus_context,test,yield
+2021,"Flax, raw or retted",380.31,380.9986179021094,random_forest|B_history_plus_context,test,yield
+2022,"Flax, raw or retted",377.16,385.7011595821913,random_forest|B_history_plus_context,test,yield
+2023,"Flax, raw or retted",376.026,379.0550191735473,random_forest|B_history_plus_context,test,yield
+2021,Grapes,7981.301999999999,7715.5776391998725,random_forest|B_history_plus_context,test,yield
+2022,Grapes,9602.88,7410.133542236736,random_forest|B_history_plus_context,test,yield
+2023,Grapes,9182.67,9042.369572655167,random_forest|B_history_plus_context,test,yield
+2021,Green garlic,9991.548,8601.656082335017,random_forest|B_history_plus_context,test,yield
+2022,Green garlic,10306.044,9652.115373046861,random_forest|B_history_plus_context,test,yield
+2023,Green garlic,10934.532,10335.256128915837,random_forest|B_history_plus_context,test,yield
+2021,"Groundnuts, excluding shelled",1516.62,1413.17333045819,random_forest|B_history_plus_context,test,yield
+2022,"Groundnuts, excluding shelled",1482.096,1511.4834721841646,random_forest|B_history_plus_context,test,yield
+2023,"Groundnuts, excluding shelled",1580.418,1465.111555887254,random_forest|B_history_plus_context,test,yield
+2021,"Jute, raw or retted",1066.548,1065.1050897578073,random_forest|B_history_plus_context,test,yield
+2022,"Jute, raw or retted",1071.336,1072.6446753048854,random_forest|B_history_plus_context,test,yield
+2023,"Jute, raw or retted",1074.318,1075.9660077567967,random_forest|B_history_plus_context,test,yield
+2021,Lemons and limes,8928.401999999998,9307.018626506277,random_forest|B_history_plus_context,test,yield
+2022,Lemons and limes,8033.718000000001,8474.762852492853,random_forest|B_history_plus_context,test,yield
+2023,Lemons and limes,8100.33,8094.5301254721,random_forest|B_history_plus_context,test,yield
+2021,"Lentils, dry",1020.894,984.6059850791925,random_forest|B_history_plus_context,test,yield
+2022,"Lentils, dry",1003.884,995.278005035769,random_forest|B_history_plus_context,test,yield
+2023,"Lentils, dry",1071.8819999999998,1029.9136671177364,random_forest|B_history_plus_context,test,yield
+2021,Lettuce and chicory,8700.006,8553.4452244724,random_forest|B_history_plus_context,test,yield
+2022,Lettuce and chicory,8311.59,8544.812624459471,random_forest|B_history_plus_context,test,yield
+2023,Lettuce and chicory,8409.366,8391.057644027047,random_forest|B_history_plus_context,test,yield
+2021,Linseed,564.564,1533.8095308975996,random_forest|B_history_plus_context,test,yield
+2022,Linseed,564.564,722.9343060941561,random_forest|B_history_plus_context,test,yield
+2023,Linseed,559.0619999999999,743.8485365295037,random_forest|B_history_plus_context,test,yield
+2021,Lupins,815.0519999999999,875.4271403706613,random_forest|B_history_plus_context,test,yield
+2022,Lupins,762.972,844.1282766489825,random_forest|B_history_plus_context,test,yield
+2023,Lupins,868.0139999999999,807.0728018645896,random_forest|B_history_plus_context,test,yield
+2021,Maize (corn),3287.592,3143.207728769874,random_forest|B_history_plus_context,test,yield
+2022,Maize (corn),3153.486,3291.9208606023813,random_forest|B_history_plus_context,test,yield
+2023,Maize (corn),3201.87,3114.4158344246557,random_forest|B_history_plus_context,test,yield
+2021,"Mangoes, guavas and mangosteens",3119.886,4465.512305570949,random_forest|B_history_plus_context,test,yield
+2022,"Mangoes, guavas and mangosteens",4461.03,3566.3432863152216,random_forest|B_history_plus_context,test,yield
+2023,"Mangoes, guavas and mangosteens",4827.06,4199.188112130639,random_forest|B_history_plus_context,test,yield
+2021,Okra,6149.724,6115.4807531425,random_forest|B_history_plus_context,test,yield
+2022,Okra,5076.035999999999,6173.1393471823785,random_forest|B_history_plus_context,test,yield
+2023,Okra,6398.07,5691.322321594176,random_forest|B_history_plus_context,test,yield
+2021,Olives,4095.168,4041.930294911635,random_forest|B_history_plus_context,test,yield
+2022,Olives,3770.802,3954.9847946544837,random_forest|B_history_plus_context,test,yield
+2023,Olives,4265.982,3791.6522884626474,random_forest|B_history_plus_context,test,yield
+2021,"Onions and shallots, dry (excluding dehydrated)",14833.853999999998,14349.593908571374,random_forest|B_history_plus_context,test,yield
+2022,"Onions and shallots, dry (excluding dehydrated)",15080.813999999998,14593.876669141542,random_forest|B_history_plus_context,test,yield
+2023,"Onions and shallots, dry (excluding dehydrated)",15098.118,14788.15818112117,random_forest|B_history_plus_context,test,yield
+2021,Oranges,9620.52,9816.343486898017,random_forest|B_history_plus_context,test,yield
+2022,Oranges,9158.31,9530.30409080546,random_forest|B_history_plus_context,test,yield
+2023,Oranges,9907.128,9103.825175293037,random_forest|B_history_plus_context,test,yield
+2021,"Other beans, green",4432.176,4289.994717453499,random_forest|B_history_plus_context,test,yield
+2022,"Other beans, green",4473.335999999999,4401.935743055052,random_forest|B_history_plus_context,test,yield
+2023,"Other beans, green",4431.965999999999,4438.849773631522,random_forest|B_history_plus_context,test,yield
+2021,"Other citrus fruit, n.e.c.",5563.95,5511.778749821471,random_forest|B_history_plus_context,test,yield
+2022,"Other citrus fruit, n.e.c.",5530.476,5530.979533233295,random_forest|B_history_plus_context,test,yield
+2023,"Other citrus fruit, n.e.c.",5487.678,5520.69067153738,random_forest|B_history_plus_context,test,yield
+2021,"Other fruits, n.e.c.",8937.138,8778.7638607122,random_forest|B_history_plus_context,test,yield
+2022,"Other fruits, n.e.c.",8889.048,8952.15277737317,random_forest|B_history_plus_context,test,yield
+2023,"Other fruits, n.e.c.",8919.498,8897.766348987776,random_forest|B_history_plus_context,test,yield
+2021,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1156.1339999999998,1184.6382073191487,random_forest|B_history_plus_context,test,yield
+2022,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1155.672,1174.049673774874,random_forest|B_history_plus_context,test,yield
+2023,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",1054.452,1176.1376526929203,random_forest|B_history_plus_context,test,yield
+2021,Other pulses n.e.c.,934.962,941.5772444364984,random_forest|B_history_plus_context,test,yield
+2022,Other pulses n.e.c.,934.836,938.2209395199825,random_forest|B_history_plus_context,test,yield
+2023,Other pulses n.e.c.,935.928,940.2922684543926,random_forest|B_history_plus_context,test,yield
+2021,Other stone fruits,3209.556,3204.0210122658304,random_forest|B_history_plus_context,test,yield
+2022,Other stone fruits,3209.682,3211.7609663054586,random_forest|B_history_plus_context,test,yield
+2023,Other stone fruits,3209.388,3217.759177473459,random_forest|B_history_plus_context,test,yield
+2021,"Other tropical fruits, n.e.c.",3306.8279999999995,3292.26581776447,random_forest|B_history_plus_context,test,yield
+2022,"Other tropical fruits, n.e.c.",3307.668,3298.3287041001677,random_forest|B_history_plus_context,test,yield
+2023,"Other tropical fruits, n.e.c.",3309.474,3311.0491468410614,random_forest|B_history_plus_context,test,yield
+2021,"Other vegetables, fresh n.e.c.",2500.764,2357.898554832375,random_forest|B_history_plus_context,test,yield
+2022,"Other vegetables, fresh n.e.c.",2508.156,2479.630745142682,random_forest|B_history_plus_context,test,yield
+2023,"Other vegetables, fresh n.e.c.",2464.77,2475.3307795881224,random_forest|B_history_plus_context,test,yield
+2021,Peaches and nectarines,8999.088,7933.651011344573,random_forest|B_history_plus_context,test,yield
+2022,Peaches and nectarines,7276.794,8940.232737410255,random_forest|B_history_plus_context,test,yield
+2023,Peaches and nectarines,6782.915999999999,7790.065247746344,random_forest|B_history_plus_context,test,yield
+2021,Pears,6367.914,5338.623600815506,random_forest|B_history_plus_context,test,yield
+2022,Pears,5701.584,6013.297604509705,random_forest|B_history_plus_context,test,yield
+2023,Pears,5996.045999999999,5800.623337280496,random_forest|B_history_plus_context,test,yield
+2021,"Peas, dry",1220.268,1234.6867647854933,random_forest|B_history_plus_context,test,yield
+2022,"Peas, dry",1601.04,1222.6370227971236,random_forest|B_history_plus_context,test,yield
+2023,"Peas, dry",964.866,1514.4843199599354,random_forest|B_history_plus_context,test,yield
+2021,"Peas, green",4179.42,3309.381866730869,random_forest|B_history_plus_context,test,yield
+2022,"Peas, green",2506.056,3996.8975651708997,random_forest|B_history_plus_context,test,yield
+2023,"Peas, green",4261.487999999999,3215.598903477568,random_forest|B_history_plus_context,test,yield
+2021,Plums and sloes,6824.874,5238.527034341304,random_forest|B_history_plus_context,test,yield
+2022,Plums and sloes,5460.0,6569.39646490174,random_forest|B_history_plus_context,test,yield
+2023,Plums and sloes,6031.242,5788.55507643332,random_forest|B_history_plus_context,test,yield
+2021,Pomelos and grapefruits,5886.258,5802.539878232758,random_forest|B_history_plus_context,test,yield
+2022,Pomelos and grapefruits,6320.664,5886.397565081887,random_forest|B_history_plus_context,test,yield
+2023,Pomelos and grapefruits,6720.0,6025.154235121275,random_forest|B_history_plus_context,test,yield
+2021,Potatoes,12479.166,11288.464106984158,random_forest|B_history_plus_context,test,yield
+2022,Potatoes,12324.144,11630.9823681156,random_forest|B_history_plus_context,test,yield
+2023,Potatoes,13203.54,12279.265276215965,random_forest|B_history_plus_context,test,yield
+2021,"Pumpkins, squash and gourds",8543.052,8962.192494742501,random_forest|B_history_plus_context,test,yield
+2022,"Pumpkins, squash and gourds",9126.096,8210.501604972245,random_forest|B_history_plus_context,test,yield
+2023,"Pumpkins, squash and gourds",7879.41,9132.477919882724,random_forest|B_history_plus_context,test,yield
+2021,Quinces,3032.526,2988.094370864492,random_forest|B_history_plus_context,test,yield
+2022,Quinces,2989.014,3013.9506869873926,random_forest|B_history_plus_context,test,yield
+2023,Quinces,2957.304,2993.0430861918953,random_forest|B_history_plus_context,test,yield
+2021,Rice,3837.75,3924.2955126585002,random_forest|B_history_plus_context,test,yield
+2022,Rice,3740.016,3776.9615607719456,random_forest|B_history_plus_context,test,yield
+2023,Rice,3844.218,3733.714789762085,random_forest|B_history_plus_context,test,yield
+2021,Rye,839.496,845.5736800423639,random_forest|B_history_plus_context,test,yield
+2022,Rye,839.2019999999999,844.965187417343,random_forest|B_history_plus_context,test,yield
+2023,Rye,839.0759999999999,845.5279054459919,random_forest|B_history_plus_context,test,yield
+2021,"Seed cotton, unginned",1282.512,1158.7188642205,random_forest|B_history_plus_context,test,yield
+2022,"Seed cotton, unginned",1287.342,1214.309529367155,random_forest|B_history_plus_context,test,yield
+2023,"Seed cotton, unginned",1272.6,1280.5553587092968,random_forest|B_history_plus_context,test,yield
+2021,Sesame seed,578.2139999999999,590.7429119419346,random_forest|B_history_plus_context,test,yield
+2022,Sesame seed,537.684,580.851250017098,random_forest|B_history_plus_context,test,yield
+2023,Sesame seed,444.612,546.339991777059,random_forest|B_history_plus_context,test,yield
+2021,Sorghum,2210.922,2085.914986832771,random_forest|B_history_plus_context,test,yield
+2022,Sorghum,2107.3920000000003,2227.5601284296104,random_forest|B_history_plus_context,test,yield
+2023,Sorghum,2166.192,2136.6952242470497,random_forest|B_history_plus_context,test,yield
+2021,Soya beans,1275.204,1213.6563389433745,random_forest|B_history_plus_context,test,yield
+2022,Soya beans,1321.866,1297.0698295655855,random_forest|B_history_plus_context,test,yield
+2023,Soya beans,1245.258,1336.1720017653306,random_forest|B_history_plus_context,test,yield
+2021,Spinach,7067.634,6467.376762529911,random_forest|B_history_plus_context,test,yield
+2022,Spinach,6402.396,6918.918330760877,random_forest|B_history_plus_context,test,yield
+2023,Spinach,7217.574,6442.390959274255,random_forest|B_history_plus_context,test,yield
+2021,Strawberries,16239.762,14286.5928718865,random_forest|B_history_plus_context,test,yield
+2022,Strawberries,15043.853999999998,15657.824778445653,random_forest|B_history_plus_context,test,yield
+2023,Strawberries,15140.58,15179.759387910772,random_forest|B_history_plus_context,test,yield
+2021,String beans,2900.856,2898.430153563325,random_forest|B_history_plus_context,test,yield
+2022,String beans,2901.15,2907.155196024551,random_forest|B_history_plus_context,test,yield
+2023,String beans,2901.066,2908.9867551430048,random_forest|B_history_plus_context,test,yield
+2021,Sugar beet,20782.692,28573.41197678501,random_forest|B_history_plus_context,test,yield
+2022,Sugar beet,20955.564,23218.732897280308,random_forest|B_history_plus_context,test,yield
+2023,Sugar beet,21336.966,22409.475773988528,random_forest|B_history_plus_context,test,yield
+2021,Sugar cane,46594.212,38224.70070511083,random_forest|B_history_plus_context,test,yield
+2022,Sugar cane,46687.578,43762.425292165826,random_forest|B_history_plus_context,test,yield
+2023,Sugar cane,45069.948,46892.12922592199,random_forest|B_history_plus_context,test,yield
+2021,Sunflower seed,1010.898,1147.5445372317656,random_forest|B_history_plus_context,test,yield
+2022,Sunflower seed,1053.318,1057.611537380117,random_forest|B_history_plus_context,test,yield
+2023,Sunflower seed,1397.508,1099.648651562557,random_forest|B_history_plus_context,test,yield
+2021,Sweet potatoes,14795.424,12284.418356850272,random_forest|B_history_plus_context,test,yield
+2022,Sweet potatoes,14491.596,13931.644111244606,random_forest|B_history_plus_context,test,yield
+2023,Sweet potatoes,15984.612,13954.091236707412,random_forest|B_history_plus_context,test,yield
+2021,"Tangerines, mandarins, clementines",9188.802,9014.05502169876,random_forest|B_history_plus_context,test,yield
+2022,"Tangerines, mandarins, clementines",9168.474,9167.3283610492,random_forest|B_history_plus_context,test,yield
+2023,"Tangerines, mandarins, clementines",9864.161999999998,9113.921410746547,random_forest|B_history_plus_context,test,yield
+2021,Taro,14255.808,14996.942633045588,random_forest|B_history_plus_context,test,yield
+2022,Taro,13477.464,14775.931107554368,random_forest|B_history_plus_context,test,yield
+2023,Taro,14692.356000000002,14190.18872967513,random_forest|B_history_plus_context,test,yield
+2021,Tomatoes,17895.233999999997,15890.512376199049,random_forest|B_history_plus_context,test,yield
+2022,Tomatoes,16958.466,17388.386275965346,random_forest|B_history_plus_context,test,yield
+2023,Tomatoes,18017.454,16626.43665826533,random_forest|B_history_plus_context,test,yield
+2021,Vetches,1255.6319999999998,1268.661464984776,random_forest|B_history_plus_context,test,yield
+2022,Vetches,1273.1039999999998,1259.2269229046287,random_forest|B_history_plus_context,test,yield
+2023,Vetches,1273.44,1285.9245037350704,random_forest|B_history_plus_context,test,yield
+2021,"Walnuts, in shell",2186.31,2188.7903623314123,random_forest|B_history_plus_context,test,yield
+2022,"Walnuts, in shell",2184.63,2189.1877872942973,random_forest|B_history_plus_context,test,yield
+2023,"Walnuts, in shell",2183.6220000000003,2202.117154790072,random_forest|B_history_plus_context,test,yield
+2021,Watermelons,13664.364,12161.611478449142,random_forest|B_history_plus_context,test,yield
+2022,Watermelons,14051.183999999996,12523.573713053142,random_forest|B_history_plus_context,test,yield
+2023,Watermelons,14053.074,14018.551575263578,random_forest|B_history_plus_context,test,yield
+2021,Wheat,2877.21,2632.8587732749347,random_forest|B_history_plus_context,test,yield
+2022,Wheat,2813.538,2875.2277724849946,random_forest|B_history_plus_context,test,yield
+2023,Wheat,2846.298,2759.6180595058336,random_forest|B_history_plus_context,test,yield
+2021,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30215.53,30622.68,persistence,test,production
+2022,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30355.79,30215.53,persistence,test,production
+2023,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30398.0,30355.79,persistence,test,production
+2021,Apples,863370.0,751200.0,persistence,test,production
+2022,Apples,887600.0,863370.0,persistence,test,production
+2023,Apples,943661.0,887600.0,persistence,test,production
+2021,Apricots,66207.0,66280.0,persistence,test,production
+2022,Apricots,69076.0,66207.0,persistence,test,production
+2023,Apricots,81921.0,69076.0,persistence,test,production
+2021,Artichokes,502189.0,311000.0,persistence,test,production
+2022,Artichokes,465579.0,502189.0,persistence,test,production
+2023,Artichokes,594063.0,465579.0,persistence,test,production
+2021,Bananas,1185148.0,1347000.0,persistence,test,production
+2022,Bananas,1212568.0,1185148.0,persistence,test,production
+2023,Bananas,1358113.0,1212568.0,persistence,test,production
+2021,Barley,87644.0,109041.0,persistence,test,production
+2022,Barley,91877.0,87644.0,persistence,test,production
+2023,Barley,117617.0,91877.0,persistence,test,production
+2021,"Beans, dry",170236.92,125200.0,persistence,test,production
+2022,"Beans, dry",176502.0,170236.92,persistence,test,production
+2023,"Beans, dry",163036.0,176502.0,persistence,test,production
+2021,"Broad beans and horse beans, dry",132210.0,125123.0,persistence,test,production
+2022,"Broad beans and horse beans, dry",130093.0,132210.0,persistence,test,production
+2023,"Broad beans and horse beans, dry",163036.0,130093.0,persistence,test,production
+2021,"Broad beans and horse beans, green",134591.0,174496.0,persistence,test,production
+2022,"Broad beans and horse beans, green",46409.0,134591.0,persistence,test,production
+2023,"Broad beans and horse beans, green",32454.0,46409.0,persistence,test,production
+2021,Cabbages,483049.0,473250.0,persistence,test,production
+2022,Cabbages,497045.0,483049.0,persistence,test,production
+2023,Cabbages,563148.0,497045.0,persistence,test,production
+2021,Cantaloupes and other melons,538967.0,135200.0,persistence,test,production
+2022,Cantaloupes and other melons,1019085.0,538967.0,persistence,test,production
+2023,Cantaloupes and other melons,569668.0,1019085.0,persistence,test,production
+2021,Carrots and turnips,195210.0,195600.0,persistence,test,production
+2022,Carrots and turnips,258128.0,195210.0,persistence,test,production
+2023,Carrots and turnips,258128.0,258128.0,persistence,test,production
+2021,Cauliflowers and broccoli,110425.0,115000.0,persistence,test,production
+2022,Cauliflowers and broccoli,111944.0,110425.0,persistence,test,production
+2023,Cauliflowers and broccoli,176130.0,111944.0,persistence,test,production
+2021,"Chick peas, dry",951.0,5932.0,persistence,test,production
+2022,"Chick peas, dry",2315.0,951.0,persistence,test,production
+2023,"Chick peas, dry",2317.0,2315.0,persistence,test,production
+2021,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",63537.9,62406.29,persistence,test,production
+2022,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",62668.19,63537.9,persistence,test,production
+2023,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",62870.79,62668.19,persistence,test,production
+2021,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",722997.0,867000.0,persistence,test,production
+2022,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",1142696.0,722997.0,persistence,test,production
+2023,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",1092794.0,1142696.0,persistence,test,production
+2021,"Cow peas, dry",7264.15,7239.57,persistence,test,production
+2022,"Cow peas, dry",7236.72,7264.15,persistence,test,production
+2023,"Cow peas, dry",7252.46,7236.72,persistence,test,production
+2021,Cucumbers and gherkins,491650.0,443500.0,persistence,test,production
+2022,Cucumbers and gherkins,593901.0,491650.0,persistence,test,production
+2023,Cucumbers and gherkins,493870.0,593901.0,persistence,test,production
+2021,Dates,1713610.0,1711200.0,persistence,test,production
+2022,Dates,1847629.0,1713610.0,persistence,test,production
+2023,Dates,1702732.0,1847629.0,persistence,test,production
+2021,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5296.55,5210.65,persistence,test,production
+2022,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5219.38,5296.55,persistence,test,production
+2023,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5242.19,5219.38,persistence,test,production
+2021,Eggplants (aubergines),1414860.0,1278350.0,persistence,test,production
+2022,Eggplants (aubergines),1972593.0,1414860.0,persistence,test,production
+2023,Eggplants (aubergines),1813091.0,1972593.0,persistence,test,production
+2021,Figs,211438.0,299450.0,persistence,test,production
+2022,Figs,206626.0,211438.0,persistence,test,production
+2023,Figs,214972.0,206626.0,persistence,test,production
+2021,"Flax, raw or retted",7751.07,7717.53,persistence,test,production
+2022,"Flax, raw or retted",7737.11,7751.07,persistence,test,production
+2023,"Flax, raw or retted",7700.0,7737.11,persistence,test,production
+2021,Grapes,1472418.0,1184000.0,persistence,test,production
+2022,Grapes,1790734.0,1472418.0,persistence,test,production
+2023,Grapes,1715410.0,1790734.0,persistence,test,production
+2021,Green garlic,445712.0,377100.0,persistence,test,production
+2022,Green garlic,522128.0,445712.0,persistence,test,production
+2023,Green garlic,589397.0,522128.0,persistence,test,production
+2021,"Groundnuts, excluding shelled",251548.0,219480.0,persistence,test,production
+2022,"Groundnuts, excluding shelled",233719.0,251548.0,persistence,test,production
+2023,"Groundnuts, excluding shelled",272983.0,233719.0,persistence,test,production
+2021,"Jute, raw or retted",2276.92,2274.35,persistence,test,production
+2022,"Jute, raw or retted",2272.47,2276.92,persistence,test,production
+2023,"Jute, raw or retted",2275.84,2272.47,persistence,test,production
+2021,Lemons and limes,368595.0,376150.0,persistence,test,production
+2022,Lemons and limes,364559.0,368595.0,persistence,test,production
+2023,Lemons and limes,392113.0,364559.0,persistence,test,production
+2021,"Lentils, dry",527.0,1469.0,persistence,test,production
+2022,"Lentils, dry",235.0,527.0,persistence,test,production
+2023,"Lentils, dry",490.0,235.0,persistence,test,production
+2021,Lettuce and chicory,72500.0,78000.0,persistence,test,production
+2022,Lettuce and chicory,75200.0,72500.0,persistence,test,production
+2023,Lettuce and chicory,98750.0,75200.0,persistence,test,production
+2021,Linseed,5018.0,18000.0,persistence,test,production
+2022,Linseed,13060.0,5018.0,persistence,test,production
+2023,Linseed,16596.0,13060.0,persistence,test,production
+2021,Lupins,212.0,203.0,persistence,test,production
+2022,Lupins,158.0,212.0,persistence,test,production
+2023,Lupins,124.0,158.0,persistence,test,production
+2021,Maize (corn),8035715.0,7593175.0,persistence,test,production
+2022,Maize (corn),6857490.0,8035715.0,persistence,test,production
+2023,Maize (corn),7446859.0,6857490.0,persistence,test,production
+2021,"Mangoes, guavas and mangosteens",1123915.0,1544350.0,persistence,test,production
+2022,"Mangoes, guavas and mangosteens",1645866.0,1123915.0,persistence,test,production
+2023,"Mangoes, guavas and mangosteens",1793308.0,1645866.0,persistence,test,production
+2021,Okra,82722.0,87400.0,persistence,test,production
+2022,Okra,118055.0,82722.0,persistence,test,production
+2023,Okra,98591.0,118055.0,persistence,test,production
+2021,Olives,1056548.0,968400.0,persistence,test,production
+2022,Olives,1011444.0,1056548.0,persistence,test,production
+2023,Olives,1185196.0,1011444.0,persistence,test,production
+2021,"Onions and shallots, dry (excluding dehydrated)",3575245.0,3199250.0,persistence,test,production
+2022,"Onions and shallots, dry (excluding dehydrated)",3623617.0,3575245.0,persistence,test,production
+2023,"Onions and shallots, dry (excluding dehydrated)",3373679.0,3623617.0,persistence,test,production
+2021,Oranges,3173430.0,3966200.0,persistence,test,production
+2022,Oranges,3159793.0,3173430.0,persistence,test,production
+2023,Oranges,3471724.0,3159793.0,persistence,test,production
+2021,"Other beans, green",190745.04,201620.97,persistence,test,production
+2022,"Other beans, green",165812.0,190745.04,persistence,test,production
+2023,"Other beans, green",162832.0,165812.0,persistence,test,production
+2021,"Other citrus fruit, n.e.c.",5507.46,5426.65,persistence,test,production
+2022,"Other citrus fruit, n.e.c.",5435.98,5507.46,persistence,test,production
+2023,"Other citrus fruit, n.e.c.",5438.72,5435.98,persistence,test,production
+2021,"Other fruits, n.e.c.",493184.05,485315.22,persistence,test,production
+2022,"Other fruits, n.e.c.",494489.71,493184.05,persistence,test,production
+2023,"Other fruits, n.e.c.",496567.1,494489.71,persistence,test,production
+2021,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4019.0,3950.0,persistence,test,production
+2022,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4210.0,4019.0,persistence,test,production
+2023,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4184.04,4210.0,persistence,test,production
+2021,Other pulses n.e.c.,7465.08,7480.61,persistence,test,production
+2022,Other pulses n.e.c.,7480.42,7465.08,persistence,test,production
+2023,Other pulses n.e.c.,7475.37,7480.42,persistence,test,production
+2021,Other stone fruits,1128.64,1142.49,persistence,test,production
+2022,Other stone fruits,1132.78,1128.64,persistence,test,production
+2023,Other stone fruits,1134.64,1132.78,persistence,test,production
+2021,"Other tropical fruits, n.e.c.",28165.62,27256.66,persistence,test,production
+2022,"Other tropical fruits, n.e.c.",27408.01,28165.62,persistence,test,production
+2023,"Other tropical fruits, n.e.c.",27500.58,27408.01,persistence,test,production
+2021,"Other vegetables, fresh n.e.c.",723252.63,690559.18,persistence,test,production
+2022,"Other vegetables, fresh n.e.c.",723402.8,723252.63,persistence,test,production
+2023,"Other vegetables, fresh n.e.c.",712404.87,723402.8,persistence,test,production
+2021,Peaches and nectarines,276608.0,273500.0,persistence,test,production
+2022,Peaches and nectarines,259522.0,276608.0,persistence,test,production
+2023,Peaches and nectarines,242780.0,259522.0,persistence,test,production
+2021,Pears,82746.0,79350.0,persistence,test,production
+2022,Pears,84885.0,82746.0,persistence,test,production
+2023,Pears,88784.0,84885.0,persistence,test,production
+2021,"Peas, dry",430.0,420.0,persistence,test,production
+2022,"Peas, dry",1014.0,430.0,persistence,test,production
+2023,"Peas, dry",1190.0,1014.0,persistence,test,production
+2021,"Peas, green",171375.0,152000.0,persistence,test,production
+2022,"Peas, green",98452.0,171375.0,persistence,test,production
+2023,"Peas, green",181285.0,98452.0,persistence,test,production
+2021,Plums and sloes,46653.0,17280.0,persistence,test,production
+2022,Plums and sloes,44424.0,46653.0,persistence,test,production
+2023,Plums and sloes,49284.0,44424.0,persistence,test,production
+2021,Pomelos and grapefruits,9781.0,1750.0,persistence,test,production
+2022,Pomelos and grapefruits,9180.0,9781.0,persistence,test,production
+2023,Pomelos and grapefruits,2720.0,9180.0,persistence,test,production
+2021,Potatoes,6273931.0,6786340.0,persistence,test,production
+2022,Potatoes,7210464.0,6273931.0,persistence,test,production
+2023,Potatoes,8572519.0,7210464.0,persistence,test,production
+2021,"Pumpkins, squash and gourds",152900.0,415200.0,persistence,test,production
+2022,"Pumpkins, squash and gourds",512800.0,152900.0,persistence,test,production
+2023,"Pumpkins, squash and gourds",1026200.0,512800.0,persistence,test,production
+2021,Quinces,43.32,43.39,persistence,test,production
+2022,Quinces,46.54,43.32,persistence,test,production
+2023,Quinces,48.06,46.54,persistence,test,production
+2021,Rice,4241894.0,4804000.0,persistence,test,production
+2022,Rice,4300578.0,4241894.0,persistence,test,production
+2023,Rice,6228827.0,4300578.0,persistence,test,production
+2021,Rye,95503.98,95105.25,persistence,test,production
+2022,Rye,95222.48,95503.98,persistence,test,production
+2023,Rye,95422.12,95222.48,persistence,test,production
+2021,"Seed cotton, unginned",305000.0,160000.0,persistence,test,production
+2022,"Seed cotton, unginned",430735.0,305000.0,persistence,test,production
+2023,"Seed cotton, unginned",324799.0,430735.0,persistence,test,production
+2021,Sesame seed,53206.0,61400.0,persistence,test,production
+2022,Sesame seed,50821.0,53206.0,persistence,test,production
+2023,Sesame seed,39419.0,50821.0,persistence,test,production
+2021,Sorghum,793926.0,758200.0,persistence,test,production
+2022,Sorghum,1037342.0,793926.0,persistence,test,production
+2023,Sorghum,841957.0,1037342.0,persistence,test,production
+2021,Soya beans,62586.0,36420.0,persistence,test,production
+2022,Soya beans,116681.0,62586.0,persistence,test,production
+2023,Soya beans,188158.0,116681.0,persistence,test,production
+2021,Spinach,28692.0,30000.0,persistence,test,production
+2022,Spinach,22475.0,28692.0,persistence,test,production
+2023,Spinach,27358.0,22475.0,persistence,test,production
+2021,Strawberries,663659.0,438730.0,persistence,test,production
+2022,Strawberries,689013.0,663659.0,persistence,test,production
+2023,Strawberries,882948.0,689013.0,persistence,test,production
+2021,String beans,310.72,310.39,persistence,test,production
+2022,String beans,311.17,310.72,persistence,test,production
+2023,String beans,310.76,311.17,persistence,test,production
+2021,Sugar beet,14195489.0,10284000.0,persistence,test,production
+2022,Sugar beet,12534816.0,14195489.0,persistence,test,production
+2023,Sugar beet,14058070.0,12534816.0,persistence,test,production
+2021,Sugar cane,15959305.0,15860450.0,persistence,test,production
+2022,Sugar cane,15564534.0,15959305.0,persistence,test,production
+2023,Sugar cane,14252296.0,15564534.0,persistence,test,production
+2021,Sunflower seed,21539.0,21400.0,persistence,test,production
+2022,Sunflower seed,59480.0,21539.0,persistence,test,production
+2023,Sunflower seed,106557.0,59480.0,persistence,test,production
+2021,Sweet potatoes,491182.0,531285.0,persistence,test,production
+2022,Sweet potatoes,318624.0,491182.0,persistence,test,production
+2023,Sweet potatoes,391851.0,318624.0,persistence,test,production
+2021,"Tangerines, mandarins, clementines",1103750.0,1097579.28,persistence,test,production
+2022,"Tangerines, mandarins, clementines",1174895.0,1103750.0,persistence,test,production
+2023,"Tangerines, mandarins, clementines",1269682.0,1174895.0,persistence,test,production
+2021,Taro,156734.0,133450.0,persistence,test,production
+2022,Taro,177731.0,156734.0,persistence,test,production
+2023,Taro,140487.0,177731.0,persistence,test,production
+2021,Tomatoes,6389295.0,6493950.0,persistence,test,production
+2022,Tomatoes,6367592.0,6389295.0,persistence,test,production
+2023,Tomatoes,7115604.0,6367592.0,persistence,test,production
+2021,Vetches,2264.83,2302.12,persistence,test,production
+2022,Vetches,2277.21,2264.83,persistence,test,production
+2023,Vetches,2281.38,2277.21,persistence,test,production
+2021,"Walnuts, in shell",23565.41,23634.85,persistence,test,production
+2022,"Walnuts, in shell",23631.65,23565.41,persistence,test,production
+2023,"Walnuts, in shell",23606.0,23631.65,persistence,test,production
+2021,Watermelons,931914.0,1129000.0,persistence,test,production
+2022,Watermelons,1000423.0,931914.0,persistence,test,production
+2023,Watermelons,695661.0,1000423.0,persistence,test,production
+2021,Wheat,9842410.95,9101785.0,persistence,test,production
+2022,Wheat,9622993.0,9842410.95,persistence,test,production
+2023,Wheat,9065380.0,9622993.0,persistence,test,production
+2021,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30215.53,30980.30200906277,xgboost|A_history,test,production
+2022,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30355.79,30613.96571978569,xgboost|A_history,test,production
+2023,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30398.0,30710.29517742038,xgboost|A_history,test,production
+2021,Apples,863370.0,764559.5194816589,xgboost|A_history,test,production
+2022,Apples,887600.0,847781.1668694019,xgboost|A_history,test,production
+2023,Apples,943661.0,881450.3131866455,xgboost|A_history,test,production
+2021,Apricots,66207.0,72056.87730789185,xgboost|A_history,test,production
+2022,Apricots,69076.0,70002.96382534504,xgboost|A_history,test,production
+2023,Apricots,81921.0,72938.35970211029,xgboost|A_history,test,production
+2021,Artichokes,502189.0,330330.20758628845,xgboost|A_history,test,production
+2022,Artichokes,465579.0,521074.31998610497,xgboost|A_history,test,production
+2023,Artichokes,594063.0,472239.9935384989,xgboost|A_history,test,production
+2021,Bananas,1185148.0,1359124.5299577713,xgboost|A_history,test,production
+2022,Bananas,1212568.0,1225762.5138921738,xgboost|A_history,test,production
+2023,Bananas,1358113.0,1228262.1587285995,xgboost|A_history,test,production
+2021,Barley,87644.0,107824.90010887384,xgboost|A_history,test,production
+2022,Barley,91877.0,92210.34145021439,xgboost|A_history,test,production
+2023,Barley,117617.0,93295.61256015301,xgboost|A_history,test,production
+2021,"Beans, dry",170236.92,135622.3982810974,xgboost|A_history,test,production
+2022,"Beans, dry",176502.0,169520.3248411703,xgboost|A_history,test,production
+2023,"Beans, dry",163036.0,158516.5231078863,xgboost|A_history,test,production
+2021,"Broad beans and horse beans, dry",132210.0,110318.21691483259,xgboost|A_history,test,production
+2022,"Broad beans and horse beans, dry",130093.0,120900.13450026512,xgboost|A_history,test,production
+2023,"Broad beans and horse beans, dry",163036.0,122498.58837652206,xgboost|A_history,test,production
+2021,"Broad beans and horse beans, green",134591.0,174246.35026741028,xgboost|A_history,test,production
+2022,"Broad beans and horse beans, green",46409.0,132856.38926512003,xgboost|A_history,test,production
+2023,"Broad beans and horse beans, green",32454.0,63423.58118772507,xgboost|A_history,test,production
+2021,Cabbages,483049.0,483545.8264052868,xgboost|A_history,test,production
+2022,Cabbages,497045.0,491293.80924260616,xgboost|A_history,test,production
+2023,Cabbages,563148.0,502599.25897300243,xgboost|A_history,test,production
+2021,Cantaloupes and other melons,538967.0,135223.51484298706,xgboost|A_history,test,production
+2022,Cantaloupes and other melons,1019085.0,445577.2072401643,xgboost|A_history,test,production
+2023,Cantaloupes and other melons,569668.0,644304.9006664753,xgboost|A_history,test,production
+2021,Carrots and turnips,195210.0,201243.89147758484,xgboost|A_history,test,production
+2022,Carrots and turnips,258128.0,196967.1117246151,xgboost|A_history,test,production
+2023,Carrots and turnips,258128.0,257908.60094833374,xgboost|A_history,test,production
+2021,Cauliflowers and broccoli,110425.0,114407.29528665543,xgboost|A_history,test,production
+2022,Cauliflowers and broccoli,111944.0,111165.31252563,xgboost|A_history,test,production
+2023,Cauliflowers and broccoli,176130.0,115910.19751930237,xgboost|A_history,test,production
+2021,"Chick peas, dry",951.0,5200.663506269455,xgboost|A_history,test,production
+2022,"Chick peas, dry",2315.0,494.73606133461,xgboost|A_history,test,production
+2023,"Chick peas, dry",2317.0,2638.616192340851,xgboost|A_history,test,production
+2021,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",63537.9,63724.91789347291,xgboost|A_history,test,production
+2022,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",62668.19,64880.43850425482,xgboost|A_history,test,production
+2023,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",62870.79,64087.75919000149,xgboost|A_history,test,production
+2021,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",722997.0,869956.4541578293,xgboost|A_history,test,production
+2022,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",1142696.0,759719.8792623281,xgboost|A_history,test,production
+2023,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",1092794.0,1054666.6996221542,xgboost|A_history,test,production
+2021,"Cow peas, dry",7264.15,7324.116145802736,xgboost|A_history,test,production
+2022,"Cow peas, dry",7236.72,7348.983199352026,xgboost|A_history,test,production
+2023,"Cow peas, dry",7252.46,7321.232862539292,xgboost|A_history,test,production
+2021,Cucumbers and gherkins,491650.0,433732.36671090126,xgboost|A_history,test,production
+2022,Cucumbers and gherkins,593901.0,493412.02840805054,xgboost|A_history,test,production
+2023,Cucumbers and gherkins,493870.0,581171.3205762506,xgboost|A_history,test,production
+2021,Dates,1713610.0,1724032.661819458,xgboost|A_history,test,production
+2022,Dates,1847629.0,1719894.8240447044,xgboost|A_history,test,production
+2023,Dates,1702732.0,1842402.3597552776,xgboost|A_history,test,production
+2021,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5296.55,5271.501732164621,xgboost|A_history,test,production
+2022,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5219.38,5358.404901403189,xgboost|A_history,test,production
+2023,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5242.19,5288.205118312836,xgboost|A_history,test,production
+2021,Eggplants (aubergines),1414860.0,1283722.2468078136,xgboost|A_history,test,production
+2022,Eggplants (aubergines),1972593.0,1377787.3840355873,xgboost|A_history,test,production
+2023,Eggplants (aubergines),1813091.0,2002471.3381676674,xgboost|A_history,test,production
+2021,Figs,211438.0,300176.90252661705,xgboost|A_history,test,production
+2022,Figs,206626.0,227745.12066411972,xgboost|A_history,test,production
+2023,Figs,214972.0,214547.00062394142,xgboost|A_history,test,production
+2021,"Flax, raw or retted",7751.07,7807.657924257516,xgboost|A_history,test,production
+2022,"Flax, raw or retted",7737.11,7841.589615715742,xgboost|A_history,test,production
+2023,"Flax, raw or retted",7700.0,7839.135051088333,xgboost|A_history,test,production
+2021,Grapes,1472418.0,1341537.9333496094,xgboost|A_history,test,production
+2022,Grapes,1790734.0,1515508.731729269,xgboost|A_history,test,production
+2023,Grapes,1715410.0,1698821.3338690996,xgboost|A_history,test,production
+2021,Green garlic,445712.0,380494.3283200264,xgboost|A_history,test,production
+2022,Green garlic,522128.0,443027.799990654,xgboost|A_history,test,production
+2023,Green garlic,589397.0,513194.3639574051,xgboost|A_history,test,production
+2021,"Groundnuts, excluding shelled",251548.0,222699.43462371826,xgboost|A_history,test,production
+2022,"Groundnuts, excluding shelled",233719.0,246026.39982128143,xgboost|A_history,test,production
+2023,"Groundnuts, excluding shelled",272983.0,235051.05716490746,xgboost|A_history,test,production
+2021,"Jute, raw or retted",2276.92,2300.910628145933,xgboost|A_history,test,production
+2022,"Jute, raw or retted",2272.47,2303.510641474724,xgboost|A_history,test,production
+2023,"Jute, raw or retted",2275.84,2299.0086728703973,xgboost|A_history,test,production
+2021,Lemons and limes,368595.0,376528.185403347,xgboost|A_history,test,production
+2022,Lemons and limes,364559.0,372934.28957283497,xgboost|A_history,test,production
+2023,Lemons and limes,392113.0,372402.05659401417,xgboost|A_history,test,production
+2021,"Lentils, dry",527.0,1484.8729110956192,xgboost|A_history,test,production
+2022,"Lentils, dry",235.0,551.1896073818207,xgboost|A_history,test,production
+2023,"Lentils, dry",490.0,372.7874791622162,xgboost|A_history,test,production
+2021,Lettuce and chicory,72500.0,79213.44995498657,xgboost|A_history,test,production
+2022,Lettuce and chicory,75200.0,74723.26725721359,xgboost|A_history,test,production
+2023,Lettuce and chicory,98750.0,76900.12474060059,xgboost|A_history,test,production
+2021,Linseed,5018.0,18044.945240020752,xgboost|A_history,test,production
+2022,Linseed,13060.0,6391.317723274231,xgboost|A_history,test,production
+2023,Linseed,16596.0,13284.032514095306,xgboost|A_history,test,production
+2021,Lupins,212.0,186.37316250801086,xgboost|A_history,test,production
+2022,Lupins,158.0,187.39326691627502,xgboost|A_history,test,production
+2023,Lupins,124.0,156.55382466316223,xgboost|A_history,test,production
+2021,Maize (corn),8035715.0,7046773.504830897,xgboost|A_history,test,production
+2022,Maize (corn),6857490.0,8095976.578466892,xgboost|A_history,test,production
+2023,Maize (corn),7446859.0,7372377.5804543495,xgboost|A_history,test,production
+2021,"Mangoes, guavas and mangosteens",1123915.0,1568400.568974018,xgboost|A_history,test,production
+2022,"Mangoes, guavas and mangosteens",1645866.0,1241680.9110081196,xgboost|A_history,test,production
+2023,"Mangoes, guavas and mangosteens",1793308.0,1516616.0225987434,xgboost|A_history,test,production
+2021,Okra,82722.0,83029.69160079956,xgboost|A_history,test,production
+2022,Okra,118055.0,80056.87416672707,xgboost|A_history,test,production
+2023,Okra,98591.0,114447.37093240023,xgboost|A_history,test,production
+2021,Olives,1056548.0,987391.4088249207,xgboost|A_history,test,production
+2022,Olives,1011444.0,1062327.734989643,xgboost|A_history,test,production
+2023,Olives,1185196.0,1023351.2380328178,xgboost|A_history,test,production
+2021,"Onions and shallots, dry (excluding dehydrated)",3575245.0,3282462.6091718674,xgboost|A_history,test,production
+2022,"Onions and shallots, dry (excluding dehydrated)",3623617.0,3636015.923950076,xgboost|A_history,test,production
+2023,"Onions and shallots, dry (excluding dehydrated)",3373679.0,3712333.025947571,xgboost|A_history,test,production
+2021,Oranges,3173430.0,3979216.401052475,xgboost|A_history,test,production
+2022,Oranges,3159793.0,3265429.3450284004,xgboost|A_history,test,production
+2023,Oranges,3471724.0,3265155.1171706915,xgboost|A_history,test,production
+2021,"Other beans, green",190745.04,205574.9830823493,xgboost|A_history,test,production
+2022,"Other beans, green",165812.0,194485.7639115715,xgboost|A_history,test,production
+2023,"Other beans, green",162832.0,176956.1584277153,xgboost|A_history,test,production
+2021,"Other citrus fruit, n.e.c.",5507.46,5498.208274793625,xgboost|A_history,test,production
+2022,"Other citrus fruit, n.e.c.",5435.98,5580.083872203827,xgboost|A_history,test,production
+2023,"Other citrus fruit, n.e.c.",5438.72,5507.661304416656,xgboost|A_history,test,production
+2021,"Other fruits, n.e.c.",493184.05,488954.7046272182,xgboost|A_history,test,production
+2022,"Other fruits, n.e.c.",494489.71,496882.54469869134,xgboost|A_history,test,production
+2023,"Other fruits, n.e.c.",496567.1,498940.6790443242,xgboost|A_history,test,production
+2021,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4019.0,3962.2183084487915,xgboost|A_history,test,production
+2022,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4210.0,3973.3216838240623,xgboost|A_history,test,production
+2023,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4184.04,4155.9550058841705,xgboost|A_history,test,production
+2021,Other pulses n.e.c.,7465.08,7567.971092406511,xgboost|A_history,test,production
+2022,Other pulses n.e.c.,7480.42,7552.259727816581,xgboost|A_history,test,production
+2023,Other pulses n.e.c.,7475.37,7567.778873522282,xgboost|A_history,test,production
+2021,Other stone fruits,1128.64,1157.8675526189804,xgboost|A_history,test,production
+2022,Other stone fruits,1132.78,1143.831136016846,xgboost|A_history,test,production
+2023,Other stone fruits,1134.64,1148.026859102249,xgboost|A_history,test,production
+2021,"Other tropical fruits, n.e.c.",28165.62,27752.32289341688,xgboost|A_history,test,production
+2022,"Other tropical fruits, n.e.c.",27408.01,28677.812348735333,xgboost|A_history,test,production
+2023,"Other tropical fruits, n.e.c.",27500.58,27815.110991963145,xgboost|A_history,test,production
+2021,"Other vegetables, fresh n.e.c.",723252.63,696774.9969751477,xgboost|A_history,test,production
+2022,"Other vegetables, fresh n.e.c.",723402.8,731066.7789460659,xgboost|A_history,test,production
+2023,"Other vegetables, fresh n.e.c.",712404.87,728827.75528965,xgboost|A_history,test,production
+2021,Peaches and nectarines,276608.0,309215.60472249985,xgboost|A_history,test,production
+2022,Peaches and nectarines,259522.0,289950.43395996094,xgboost|A_history,test,production
+2023,Peaches and nectarines,242780.0,271947.37037587166,xgboost|A_history,test,production
+2021,Pears,82746.0,82548.71401190758,xgboost|A_history,test,production
+2022,Pears,84885.0,74821.93826007843,xgboost|A_history,test,production
+2023,Pears,88784.0,88868.99331986904,xgboost|A_history,test,production
+2021,"Peas, dry",430.0,302.6052403450012,xgboost|A_history,test,production
+2022,"Peas, dry",1014.0,304.80112850666046,xgboost|A_history,test,production
+2023,"Peas, dry",1190.0,536.0484262704849,xgboost|A_history,test,production
+2021,"Peas, green",171375.0,155211.93599700928,xgboost|A_history,test,production
+2022,"Peas, green",98452.0,164581.29501342773,xgboost|A_history,test,production
+2023,"Peas, green",181285.0,121085.38738775253,xgboost|A_history,test,production
+2021,Plums and sloes,46653.0,17396.685104370117,xgboost|A_history,test,production
+2022,Plums and sloes,44424.0,34571.93336927891,xgboost|A_history,test,production
+2023,Plums and sloes,49284.0,45362.71996593475,xgboost|A_history,test,production
+2021,Pomelos and grapefruits,9781.0,1763.0241215229034,xgboost|A_history,test,production
+2022,Pomelos and grapefruits,9180.0,8711.982586681843,xgboost|A_history,test,production
+2023,Pomelos and grapefruits,2720.0,8834.118118286133,xgboost|A_history,test,production
+2021,Potatoes,6273931.0,6852718.0208826065,xgboost|A_history,test,production
+2022,Potatoes,7210464.0,5945931.701931238,xgboost|A_history,test,production
+2023,Potatoes,8572519.0,7271078.909030914,xgboost|A_history,test,production
+2021,"Pumpkins, squash and gourds",152900.0,418313.67530822754,xgboost|A_history,test,production
+2022,"Pumpkins, squash and gourds",512800.0,182669.0653681755,xgboost|A_history,test,production
+2023,"Pumpkins, squash and gourds",1026200.0,438089.7583961487,xgboost|A_history,test,production
+2021,Quinces,43.32,44.12114713072777,xgboost|A_history,test,production
+2022,Quinces,46.54,43.98439325809479,xgboost|A_history,test,production
+2023,Quinces,48.06,49.22708519458771,xgboost|A_history,test,production
+2021,Rice,4241894.0,4580979.812860489,xgboost|A_history,test,production
+2022,Rice,4300578.0,4396922.774812937,xgboost|A_history,test,production
+2023,Rice,6228827.0,4342871.12928772,xgboost|A_history,test,production
+2021,Rye,95503.98,96461.94347539544,xgboost|A_history,test,production
+2022,Rye,95222.48,96866.36143047093,xgboost|A_history,test,production
+2023,Rye,95422.12,96580.84578240394,xgboost|A_history,test,production
+2021,"Seed cotton, unginned",305000.0,189375.91552734375,xgboost|A_history,test,production
+2022,"Seed cotton, unginned",430735.0,276771.2926864624,xgboost|A_history,test,production
+2023,"Seed cotton, unginned",324799.0,359995.21594911814,xgboost|A_history,test,production
+2021,Sesame seed,53206.0,56588.21893930435,xgboost|A_history,test,production
+2022,Sesame seed,50821.0,54712.13822603226,xgboost|A_history,test,production
+2023,Sesame seed,39419.0,52383.75365006924,xgboost|A_history,test,production
+2021,Sorghum,793926.0,769765.7792568207,xgboost|A_history,test,production
+2022,Sorghum,1037342.0,802503.7164974213,xgboost|A_history,test,production
+2023,Sorghum,841957.0,1025313.5755380392,xgboost|A_history,test,production
+2021,Soya beans,62586.0,37876.742169857025,xgboost|A_history,test,production
+2022,Soya beans,116681.0,61120.91630315781,xgboost|A_history,test,production
+2023,Soya beans,188158.0,98976.48406124115,xgboost|A_history,test,production
+2021,Spinach,28692.0,30045.89080810547,xgboost|A_history,test,production
+2022,Spinach,22475.0,27991.20388698578,xgboost|A_history,test,production
+2023,Spinach,27358.0,24552.506148815155,xgboost|A_history,test,production
+2021,Strawberries,663659.0,471654.5928823948,xgboost|A_history,test,production
+2022,Strawberries,689013.0,615066.9068351984,xgboost|A_history,test,production
+2023,Strawberries,882948.0,699427.9399280548,xgboost|A_history,test,production
+2021,String beans,310.72,313.8851125395298,xgboost|A_history,test,production
+2022,String beans,311.17,314.2188284683228,xgboost|A_history,test,production
+2023,String beans,310.76,314.67389564394955,xgboost|A_history,test,production
+2021,Sugar beet,14195489.0,10907599.461078644,xgboost|A_history,test,production
+2022,Sugar beet,12534816.0,14679332.590602875,xgboost|A_history,test,production
+2023,Sugar beet,14058070.0,12906737.44007492,xgboost|A_history,test,production
+2021,Sugar cane,15959305.0,16107019.769972563,xgboost|A_history,test,production
+2022,Sugar cane,15564534.0,16080417.985169888,xgboost|A_history,test,production
+2023,Sugar cane,14252296.0,15629943.721982718,xgboost|A_history,test,production
+2021,Sunflower seed,21539.0,21535.533714294434,xgboost|A_history,test,production
+2022,Sunflower seed,59480.0,22153.77730846405,xgboost|A_history,test,production
+2023,Sunflower seed,106557.0,52711.01001262665,xgboost|A_history,test,production
+2021,Sweet potatoes,491182.0,540083.2475316525,xgboost|A_history,test,production
+2022,Sweet potatoes,318624.0,453172.4038170576,xgboost|A_history,test,production
+2023,Sweet potatoes,391851.0,408862.88289642334,xgboost|A_history,test,production
+2021,"Tangerines, mandarins, clementines",1103750.0,1103583.4723022175,xgboost|A_history,test,production
+2022,"Tangerines, mandarins, clementines",1174895.0,1112027.261853218,xgboost|A_history,test,production
+2023,"Tangerines, mandarins, clementines",1269682.0,1183705.7937169075,xgboost|A_history,test,production
+2021,Taro,156734.0,132328.12605798244,xgboost|A_history,test,production
+2022,Taro,177731.0,155661.16551864147,xgboost|A_history,test,production
+2023,Taro,140487.0,177350.90187883377,xgboost|A_history,test,production
+2021,Tomatoes,6389295.0,6246619.89082396,xgboost|A_history,test,production
+2022,Tomatoes,6367592.0,6477085.075659156,xgboost|A_history,test,production
+2023,Tomatoes,7115604.0,6410281.6818265915,xgboost|A_history,test,production
+2021,Vetches,2264.83,2329.004935593605,xgboost|A_history,test,production
+2022,Vetches,2277.21,2294.6950783634184,xgboost|A_history,test,production
+2023,Vetches,2281.38,2303.804028192759,xgboost|A_history,test,production
+2021,"Walnuts, in shell",23565.41,23910.86576808095,xgboost|A_history,test,production
+2022,"Walnuts, in shell",23631.65,23840.6148242867,xgboost|A_history,test,production
+2023,"Walnuts, in shell",23606.0,23907.62839739919,xgboost|A_history,test,production
+2021,Watermelons,931914.0,1181015.6987905502,xgboost|A_history,test,production
+2022,Watermelons,1000423.0,993424.6423995495,xgboost|A_history,test,production
+2023,Watermelons,695661.0,1014171.7369933128,xgboost|A_history,test,production
+2021,Wheat,9842410.95,9205917.367587686,xgboost|A_history,test,production
+2022,Wheat,9622993.0,9665347.218274247,xgboost|A_history,test,production
+2023,Wheat,9065380.0,9709610.867046714,xgboost|A_history,test,production
+2021,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30215.53,30665.693934903145,xgboost|B_history_plus_context,test,production
+2022,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30355.79,30653.670255650282,xgboost|B_history_plus_context,test,production
+2023,"Anise, badian, coriander, cumin, caraway, fennel and juniper berries, raw",30398.0,30286.341869418025,xgboost|B_history_plus_context,test,production
+2021,Apples,863370.0,761033.6666107178,xgboost|B_history_plus_context,test,production
+2022,Apples,887600.0,848184.1054201126,xgboost|B_history_plus_context,test,production
+2023,Apples,943661.0,878993.6127662659,xgboost|B_history_plus_context,test,production
+2021,Apricots,66207.0,69840.05575180054,xgboost|B_history_plus_context,test,production
+2022,Apricots,69076.0,69619.98077559471,xgboost|B_history_plus_context,test,production
+2023,Apricots,81921.0,70384.78333616257,xgboost|B_history_plus_context,test,production
+2021,Artichokes,502189.0,316312.9394054413,xgboost|B_history_plus_context,test,production
+2022,Artichokes,465579.0,486636.6370892525,xgboost|B_history_plus_context,test,production
+2023,Artichokes,594063.0,450820.9989554286,xgboost|B_history_plus_context,test,production
+2021,Bananas,1185148.0,1358348.310828209,xgboost|B_history_plus_context,test,production
+2022,Bananas,1212568.0,1238761.181476593,xgboost|B_history_plus_context,test,production
+2023,Bananas,1358113.0,1221593.5181016922,xgboost|B_history_plus_context,test,production
+2021,Barley,87644.0,107975.03509551287,xgboost|B_history_plus_context,test,production
+2022,Barley,91877.0,92300.63288450241,xgboost|B_history_plus_context,test,production
+2023,Barley,117617.0,92451.79202270508,xgboost|B_history_plus_context,test,production
+2021,"Beans, dry",170236.92,125344.53372955322,xgboost|B_history_plus_context,test,production
+2022,"Beans, dry",176502.0,162250.6921148014,xgboost|B_history_plus_context,test,production
+2023,"Beans, dry",163036.0,156401.38790881634,xgboost|B_history_plus_context,test,production
+2021,"Broad beans and horse beans, dry",132210.0,119486.96643066406,xgboost|B_history_plus_context,test,production
+2022,"Broad beans and horse beans, dry",130093.0,126439.73073899746,xgboost|B_history_plus_context,test,production
+2023,"Broad beans and horse beans, dry",163036.0,120485.09227377176,xgboost|B_history_plus_context,test,production
+2021,"Broad beans and horse beans, green",134591.0,175637.71355438232,xgboost|B_history_plus_context,test,production
+2022,"Broad beans and horse beans, green",46409.0,131523.13163495064,xgboost|B_history_plus_context,test,production
+2023,"Broad beans and horse beans, green",32454.0,70362.44647300243,xgboost|B_history_plus_context,test,production
+2021,Cabbages,483049.0,478457.9114019871,xgboost|B_history_plus_context,test,production
+2022,Cabbages,497045.0,489889.68273961544,xgboost|B_history_plus_context,test,production
+2023,Cabbages,563148.0,495717.4207702279,xgboost|B_history_plus_context,test,production
+2021,Cantaloupes and other melons,538967.0,121296.24066352844,xgboost|B_history_plus_context,test,production
+2022,Cantaloupes and other melons,1019085.0,497579.0628308654,xgboost|B_history_plus_context,test,production
+2023,Cantaloupes and other melons,569668.0,803713.5094901919,xgboost|B_history_plus_context,test,production
+2021,Carrots and turnips,195210.0,198795.73431015015,xgboost|B_history_plus_context,test,production
+2022,Carrots and turnips,258128.0,197790.82983970642,xgboost|B_history_plus_context,test,production
+2023,Carrots and turnips,258128.0,247856.2472038269,xgboost|B_history_plus_context,test,production
+2021,Cauliflowers and broccoli,110425.0,113875.78099966049,xgboost|B_history_plus_context,test,production
+2022,Cauliflowers and broccoli,111944.0,111659.8195463419,xgboost|B_history_plus_context,test,production
+2023,Cauliflowers and broccoli,176130.0,111765.64054727554,xgboost|B_history_plus_context,test,production
+2021,"Chick peas, dry",951.0,5450.863255023956,xgboost|B_history_plus_context,test,production
+2022,"Chick peas, dry",2315.0,789.0865829586983,xgboost|B_history_plus_context,test,production
+2023,"Chick peas, dry",2317.0,2603.507351875305,xgboost|B_history_plus_context,test,production
+2021,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",63537.9,62940.87852685809,xgboost|B_history_plus_context,test,production
+2022,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",62668.19,64877.48452416658,xgboost|B_history_plus_context,test,production
+2023,"Chillies and peppers, dry (Capsicum spp., Pimenta spp.), raw",62870.79,63013.44518427491,xgboost|B_history_plus_context,test,production
+2021,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",722997.0,869785.6092453003,xgboost|B_history_plus_context,test,production
+2022,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",1142696.0,751688.3681412935,xgboost|B_history_plus_context,test,production
+2023,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",1092794.0,1103293.690167427,xgboost|B_history_plus_context,test,production
+2021,"Cow peas, dry",7264.15,7249.739011749029,xgboost|B_history_plus_context,test,production
+2022,"Cow peas, dry",7236.72,7323.450540924072,xgboost|B_history_plus_context,test,production
+2023,"Cow peas, dry",7252.46,7220.163795218468,xgboost|B_history_plus_context,test,production
+2021,Cucumbers and gherkins,491650.0,439796.5834438801,xgboost|B_history_plus_context,test,production
+2022,Cucumbers and gherkins,593901.0,484328.6207526922,xgboost|B_history_plus_context,test,production
+2023,Cucumbers and gherkins,493870.0,570643.4042100906,xgboost|B_history_plus_context,test,production
+2021,Dates,1713610.0,1724480.8299064636,xgboost|B_history_plus_context,test,production
+2022,Dates,1847629.0,1749534.9824798107,xgboost|B_history_plus_context,test,production
+2023,Dates,1702732.0,1791984.3334114552,xgboost|B_history_plus_context,test,production
+2021,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5296.55,5217.969103354215,xgboost|B_history_plus_context,test,production
+2022,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5219.38,5369.81615678072,xgboost|B_history_plus_context,test,production
+2023,"Edible roots and tubers with high starch or inulin content, n.e.c., fresh",5242.19,5210.868945600987,xgboost|B_history_plus_context,test,production
+2021,Eggplants (aubergines),1414860.0,1281613.0002737045,xgboost|B_history_plus_context,test,production
+2022,Eggplants (aubergines),1972593.0,1365561.3193237782,xgboost|B_history_plus_context,test,production
+2023,Eggplants (aubergines),1813091.0,1973376.0541956425,xgboost|B_history_plus_context,test,production
+2021,Figs,211438.0,294695.7369148731,xgboost|B_history_plus_context,test,production
+2022,Figs,206626.0,232289.8511967659,xgboost|B_history_plus_context,test,production
+2023,Figs,214972.0,211792.77813363075,xgboost|B_history_plus_context,test,production
+2021,"Flax, raw or retted",7751.07,7728.370374945402,xgboost|B_history_plus_context,test,production
+2022,"Flax, raw or retted",7737.11,7858.289059545994,xgboost|B_history_plus_context,test,production
+2023,"Flax, raw or retted",7700.0,7724.493374251127,xgboost|B_history_plus_context,test,production
+2021,Grapes,1472418.0,1325429.8973083496,xgboost|B_history_plus_context,test,production
+2022,Grapes,1790734.0,1519831.2326338291,xgboost|B_history_plus_context,test,production
+2023,Grapes,1715410.0,1749742.5483175516,xgboost|B_history_plus_context,test,production
+2021,Green garlic,445712.0,381108.6223125458,xgboost|B_history_plus_context,test,production
+2022,Green garlic,522128.0,440944.3483686447,xgboost|B_history_plus_context,test,production
+2023,Green garlic,589397.0,519304.555355072,xgboost|B_history_plus_context,test,production
+2021,"Groundnuts, excluding shelled",251548.0,219559.27708625793,xgboost|B_history_plus_context,test,production
+2022,"Groundnuts, excluding shelled",233719.0,246354.7109401226,xgboost|B_history_plus_context,test,production
+2023,"Groundnuts, excluding shelled",272983.0,231839.0887028575,xgboost|B_history_plus_context,test,production
+2021,"Jute, raw or retted",2276.92,2266.9973977982995,xgboost|B_history_plus_context,test,production
+2022,"Jute, raw or retted",2272.47,2297.7259249830245,xgboost|B_history_plus_context,test,production
+2023,"Jute, raw or retted",2275.84,2256.7711010921,xgboost|B_history_plus_context,test,production
+2021,Lemons and limes,368595.0,365239.39146995544,xgboost|B_history_plus_context,test,production
+2022,Lemons and limes,364559.0,376892.3122161627,xgboost|B_history_plus_context,test,production
+2023,Lemons and limes,392113.0,365955.89683163166,xgboost|B_history_plus_context,test,production
+2021,"Lentils, dry",527.0,1463.452335178852,xgboost|B_history_plus_context,test,production
+2022,"Lentils, dry",235.0,678.5881518125534,xgboost|B_history_plus_context,test,production
+2023,"Lentils, dry",490.0,340.5380839109421,xgboost|B_history_plus_context,test,production
+2021,Lettuce and chicory,72500.0,78089.67304229736,xgboost|B_history_plus_context,test,production
+2022,Lettuce and chicory,75200.0,74255.77640533447,xgboost|B_history_plus_context,test,production
+2023,Lettuce and chicory,98750.0,74732.6696395874,xgboost|B_history_plus_context,test,production
+2021,Linseed,5018.0,18843.05477142334,xgboost|B_history_plus_context,test,production
+2022,Linseed,13060.0,6112.62894320488,xgboost|B_history_plus_context,test,production
+2023,Linseed,16596.0,12903.0126786232,xgboost|B_history_plus_context,test,production
+2021,Lupins,212.0,163.90865886211395,xgboost|B_history_plus_context,test,production
+2022,Lupins,158.0,174.97951698303223,xgboost|B_history_plus_context,test,production
+2023,Lupins,124.0,135.61570858955383,xgboost|B_history_plus_context,test,production
+2021,Maize (corn),8035715.0,6824722.725297511,xgboost|B_history_plus_context,test,production
+2022,Maize (corn),6857490.0,8161986.706122756,xgboost|B_history_plus_context,test,production
+2023,Maize (corn),7446859.0,7162577.956241369,xgboost|B_history_plus_context,test,production
+2021,"Mangoes, guavas and mangosteens",1123915.0,1604659.0504944324,xgboost|B_history_plus_context,test,production
+2022,"Mangoes, guavas and mangosteens",1645866.0,1312898.8372814655,xgboost|B_history_plus_context,test,production
+2023,"Mangoes, guavas and mangosteens",1793308.0,1497753.7012646198,xgboost|B_history_plus_context,test,production
+2021,Okra,82722.0,84166.47084951401,xgboost|B_history_plus_context,test,production
+2022,Okra,118055.0,79905.90365302563,xgboost|B_history_plus_context,test,production
+2023,Okra,98591.0,115623.55006158352,xgboost|B_history_plus_context,test,production
+2021,Olives,1056548.0,1015391.7019844055,xgboost|B_history_plus_context,test,production
+2022,Olives,1011444.0,1090825.5100169182,xgboost|B_history_plus_context,test,production
+2023,Olives,1185196.0,1025471.6439671516,xgboost|B_history_plus_context,test,production
+2021,"Onions and shallots, dry (excluding dehydrated)",3575245.0,3282241.7899668217,xgboost|B_history_plus_context,test,production
+2022,"Onions and shallots, dry (excluding dehydrated)",3623617.0,3626041.082596183,xgboost|B_history_plus_context,test,production
+2023,"Onions and shallots, dry (excluding dehydrated)",3373679.0,3684948.79532218,xgboost|B_history_plus_context,test,production
+2021,Oranges,3173430.0,3870497.301328182,xgboost|B_history_plus_context,test,production
+2022,Oranges,3159793.0,3300541.0980176926,xgboost|B_history_plus_context,test,production
+2023,Oranges,3471724.0,3261256.8902232647,xgboost|B_history_plus_context,test,production
+2021,"Other beans, green",190745.04,203734.23148108006,xgboost|B_history_plus_context,test,production
+2022,"Other beans, green",165812.0,194045.20391043663,xgboost|B_history_plus_context,test,production
+2023,"Other beans, green",162832.0,172615.4919681549,xgboost|B_history_plus_context,test,production
+2021,"Other citrus fruit, n.e.c.",5507.46,5420.586216381192,xgboost|B_history_plus_context,test,production
+2022,"Other citrus fruit, n.e.c.",5435.98,5362.530349413157,xgboost|B_history_plus_context,test,production
+2023,"Other citrus fruit, n.e.c.",5438.72,5427.115743806362,xgboost|B_history_plus_context,test,production
+2021,"Other fruits, n.e.c.",493184.05,487560.1898206043,xgboost|B_history_plus_context,test,production
+2022,"Other fruits, n.e.c.",494489.71,499375.38938806654,xgboost|B_history_plus_context,test,production
+2023,"Other fruits, n.e.c.",496567.1,496906.6273955572,xgboost|B_history_plus_context,test,production
+2021,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4019.0,3571.058449149132,xgboost|B_history_plus_context,test,production
+2022,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4210.0,3679.193696796894,xgboost|B_history_plus_context,test,production
+2023,"Other nuts (excluding wild edible nuts and groundnuts), in shell, n.e.c.",4184.04,3832.9331946372986,xgboost|B_history_plus_context,test,production
+2021,Other pulses n.e.c.,7465.08,7491.117586911916,xgboost|B_history_plus_context,test,production
+2022,Other pulses n.e.c.,7480.42,7268.635280292034,xgboost|B_history_plus_context,test,production
+2023,Other pulses n.e.c.,7475.37,7463.306257120371,xgboost|B_history_plus_context,test,production
+2021,Other stone fruits,1128.64,1151.823336020708,xgboost|B_history_plus_context,test,production
+2022,Other stone fruits,1132.78,1145.5399840927125,xgboost|B_history_plus_context,test,production
+2023,Other stone fruits,1134.64,1137.8229903388024,xgboost|B_history_plus_context,test,production
+2021,"Other tropical fruits, n.e.c.",28165.62,27686.691351766585,xgboost|B_history_plus_context,test,production
+2022,"Other tropical fruits, n.e.c.",27408.01,28965.062047641277,xgboost|B_history_plus_context,test,production
+2023,"Other tropical fruits, n.e.c.",27500.58,27650.03446231246,xgboost|B_history_plus_context,test,production
+2021,"Other vegetables, fresh n.e.c.",723252.63,692939.1644328142,xgboost|B_history_plus_context,test,production
+2022,"Other vegetables, fresh n.e.c.",723402.8,734617.6850757301,xgboost|B_history_plus_context,test,production
+2023,"Other vegetables, fresh n.e.c.",712404.87,723086.8731909514,xgboost|B_history_plus_context,test,production
+2021,Peaches and nectarines,276608.0,302807.53511190414,xgboost|B_history_plus_context,test,production
+2022,Peaches and nectarines,259522.0,284068.68630981445,xgboost|B_history_plus_context,test,production
+2023,Peaches and nectarines,242780.0,264330.4196243286,xgboost|B_history_plus_context,test,production
+2021,Pears,82746.0,78447.67673313618,xgboost|B_history_plus_context,test,production
+2022,Pears,84885.0,74977.41114413738,xgboost|B_history_plus_context,test,production
+2023,Pears,88784.0,87016.22002959251,xgboost|B_history_plus_context,test,production
+2021,"Peas, dry",430.0,326.609970331192,xgboost|B_history_plus_context,test,production
+2022,"Peas, dry",1014.0,388.99425983428955,xgboost|B_history_plus_context,test,production
+2023,"Peas, dry",1190.0,529.4472666978836,xgboost|B_history_plus_context,test,production
+2021,"Peas, green",171375.0,154002.27546691895,xgboost|B_history_plus_context,test,production
+2022,"Peas, green",98452.0,162315.23533165455,xgboost|B_history_plus_context,test,production
+2023,"Peas, green",181285.0,116645.21651554108,xgboost|B_history_plus_context,test,production
+2021,Plums and sloes,46653.0,17305.7430267334,xgboost|B_history_plus_context,test,production
+2022,Plums and sloes,44424.0,43358.6431966424,xgboost|B_history_plus_context,test,production
+2023,Plums and sloes,49284.0,45993.82549953461,xgboost|B_history_plus_context,test,production
+2021,Pomelos and grapefruits,9781.0,1742.2161102294922,xgboost|B_history_plus_context,test,production
+2022,Pomelos and grapefruits,9180.0,9929.554786086082,xgboost|B_history_plus_context,test,production
+2023,Pomelos and grapefruits,2720.0,9079.04920578003,xgboost|B_history_plus_context,test,production
+2021,Potatoes,6273931.0,6748059.580973387,xgboost|B_history_plus_context,test,production
+2022,Potatoes,7210464.0,5854982.376096785,xgboost|B_history_plus_context,test,production
+2023,Potatoes,8572519.0,7142119.549009323,xgboost|B_history_plus_context,test,production
+2021,"Pumpkins, squash and gourds",152900.0,417120.6310272217,xgboost|B_history_plus_context,test,production
+2022,"Pumpkins, squash and gourds",512800.0,214049.9349951744,xgboost|B_history_plus_context,test,production
+2023,"Pumpkins, squash and gourds",1026200.0,471925.50325393677,xgboost|B_history_plus_context,test,production
+2021,Quinces,43.32,43.175905421972274,xgboost|B_history_plus_context,test,production
+2022,Quinces,46.54,44.55890971183777,xgboost|B_history_plus_context,test,production
+2023,Quinces,48.06,47.68942916154862,xgboost|B_history_plus_context,test,production
+2021,Rice,4241894.0,4510083.283901215,xgboost|B_history_plus_context,test,production
+2022,Rice,4300578.0,4368061.478630066,xgboost|B_history_plus_context,test,production
+2023,Rice,6228827.0,4319951.755767345,xgboost|B_history_plus_context,test,production
+2021,Rye,95503.98,95430.01066187024,xgboost|B_history_plus_context,test,production
+2022,Rye,95222.48,97019.40946932792,xgboost|B_history_plus_context,test,production
+2023,Rye,95422.12,95195.32744117736,xgboost|B_history_plus_context,test,production
+2021,"Seed cotton, unginned",305000.0,166565.49453735352,xgboost|B_history_plus_context,test,production
+2022,"Seed cotton, unginned",430735.0,285644.465982914,xgboost|B_history_plus_context,test,production
+2023,"Seed cotton, unginned",324799.0,337701.08351767063,xgboost|B_history_plus_context,test,production
+2021,Sesame seed,53206.0,56282.35374689102,xgboost|B_history_plus_context,test,production
+2022,Sesame seed,50821.0,54449.74916052818,xgboost|B_history_plus_context,test,production
+2023,Sesame seed,39419.0,52958.58062040806,xgboost|B_history_plus_context,test,production
+2021,Sorghum,793926.0,770108.1556797028,xgboost|B_history_plus_context,test,production
+2022,Sorghum,1037342.0,801892.2257845402,xgboost|B_history_plus_context,test,production
+2023,Sorghum,841957.0,1020954.5940682888,xgboost|B_history_plus_context,test,production
+2021,Soya beans,62586.0,38257.96090364456,xgboost|B_history_plus_context,test,production
+2022,Soya beans,116681.0,60787.051505327225,xgboost|B_history_plus_context,test,production
+2023,Soya beans,188158.0,108762.71352702379,xgboost|B_history_plus_context,test,production
+2021,Spinach,28692.0,29600.853323936462,xgboost|B_history_plus_context,test,production
+2022,Spinach,22475.0,28254.18627333641,xgboost|B_history_plus_context,test,production
+2023,Spinach,27358.0,24417.290830612183,xgboost|B_history_plus_context,test,production
+2021,Strawberries,663659.0,480548.22088837624,xgboost|B_history_plus_context,test,production
+2022,Strawberries,689013.0,622094.7899223566,xgboost|B_history_plus_context,test,production
+2023,Strawberries,882948.0,723803.0883339643,xgboost|B_history_plus_context,test,production
+2021,String beans,310.72,310.55954028367995,xgboost|B_history_plus_context,test,production
+2022,String beans,311.17,314.74806613922124,xgboost|B_history_plus_context,test,production
+2023,String beans,310.76,310.1919516986609,xgboost|B_history_plus_context,test,production
+2021,Sugar beet,14195489.0,10763157.002449036,xgboost|B_history_plus_context,test,production
+2022,Sugar beet,12534816.0,14084738.197144687,xgboost|B_history_plus_context,test,production
+2023,Sugar beet,14058070.0,12704099.958652496,xgboost|B_history_plus_context,test,production
+2021,Sugar cane,15959305.0,15449877.895736694,xgboost|B_history_plus_context,test,production
+2022,Sugar cane,15564534.0,15498176.726327837,xgboost|B_history_plus_context,test,production
+2023,Sugar cane,14252296.0,15400920.63406527,xgboost|B_history_plus_context,test,production
+2021,Sunflower seed,21539.0,21520.740008354187,xgboost|B_history_plus_context,test,production
+2022,Sunflower seed,59480.0,21895.004518270493,xgboost|B_history_plus_context,test,production
+2023,Sunflower seed,106557.0,50763.780353069305,xgboost|B_history_plus_context,test,production
+2021,Sweet potatoes,491182.0,521919.5955365896,xgboost|B_history_plus_context,test,production
+2022,Sweet potatoes,318624.0,448802.1787042618,xgboost|B_history_plus_context,test,production
+2023,Sweet potatoes,391851.0,375031.5156211853,xgboost|B_history_plus_context,test,production
+2021,"Tangerines, mandarins, clementines",1103750.0,1101847.3344988632,xgboost|B_history_plus_context,test,production
+2022,"Tangerines, mandarins, clementines",1174895.0,1121094.1188037395,xgboost|B_history_plus_context,test,production
+2023,"Tangerines, mandarins, clementines",1269682.0,1160420.3847163916,xgboost|B_history_plus_context,test,production
+2021,Taro,156734.0,130574.41502809525,xgboost|B_history_plus_context,test,production
+2022,Taro,177731.0,152712.61999833584,xgboost|B_history_plus_context,test,production
+2023,Taro,140487.0,175498.66508966684,xgboost|B_history_plus_context,test,production
+2021,Tomatoes,6389295.0,6523688.556057215,xgboost|B_history_plus_context,test,production
+2022,Tomatoes,6367592.0,6479439.376974106,xgboost|B_history_plus_context,test,production
+2023,Tomatoes,7115604.0,6369003.881580353,xgboost|B_history_plus_context,test,production
+2021,Vetches,2264.83,2294.677621922493,xgboost|B_history_plus_context,test,production
+2022,Vetches,2277.21,2287.030907000303,xgboost|B_history_plus_context,test,production
+2023,Vetches,2281.38,2261.4783557617666,xgboost|B_history_plus_context,test,production
+2021,"Walnuts, in shell",23565.41,23668.04852799773,xgboost|B_history_plus_context,test,production
+2022,"Walnuts, in shell",23631.65,23891.385781152247,xgboost|B_history_plus_context,test,production
+2023,"Walnuts, in shell",23606.0,23577.58539107144,xgboost|B_history_plus_context,test,production
+2021,Watermelons,931914.0,1151944.7100162506,xgboost|B_history_plus_context,test,production
+2022,Watermelons,1000423.0,992203.288091898,xgboost|B_history_plus_context,test,production
+2023,Watermelons,695661.0,1007206.13481462,xgboost|B_history_plus_context,test,production
+2021,Wheat,9842410.95,9145207.393286228,xgboost|B_history_plus_context,test,production
+2022,Wheat,9622993.0,9669291.875792384,xgboost|B_history_plus_context,test,production
+2023,Wheat,9065380.0,9605763.95176375,xgboost|B_history_plus_context,test,production
+2021,,209.66,198.61,persistence,test,electricity_total
+2022,,216.71,209.66,persistence,test,electricity_total
+2023,,221.92,216.71,persistence,test,electricity_total
+2021,,209.66,202.73069196272345,random_forest|B_history_plus_context,test,electricity_total
+2022,,216.71,214.97765170429898,random_forest|B_history_plus_context,test,electricity_total
+2023,,221.92,221.76659293264055,random_forest|B_history_plus_context,test,electricity_total
+2021,,209.66,196.67895941364182,drift,test,electricity_total
+2022,,216.71,221.3247852575399,drift,test,electricity_total
+2023,,221.92,223.99706238672138,drift,test,electricity_total
+2021,,14.9,14.08,persistence,test,electricity_hydro
+2022,,14.71,14.9,persistence,test,electricity_hydro
+2023,,15.05,14.71,persistence,test,electricity_hydro
+2021,,14.9,14.126644181787352,random_forest|A_history,test,electricity_hydro
+2022,,14.71,14.949360675328945,random_forest|A_history,test,electricity_hydro
+2023,,15.05,14.657631776791323,random_forest|A_history,test,electricity_hydro
+2021,,14.9,15.110243902439025,drift,test,electricity_hydro
+2022,,14.71,15.767755681818183,drift,test,electricity_hydro
+2023,,15.05,14.522422818791947,drift,test,electricity_hydro
+2021,,14.9,14.3615052714137,random_forest|B_history_plus_context,test,electricity_hydro
+2022,,14.71,15.173077894941626,random_forest|B_history_plus_context,test,electricity_hydro
+2023,,15.05,14.700128418649776,random_forest|B_history_plus_context,test,electricity_hydro

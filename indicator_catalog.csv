@@ -1,0 +1,223 @@
+dataset,indicator,unit,year_min,year_max,n_obs,n_unique_values,static_value,min,max
+water,% of agricultural GVA produced by irrigated agriculture,%,2021,2023,3,1,True,100.0,100.0
+water,% of agricultural water managed area equipped for irrigation,%,2021,2023,3,1,True,100.0,100.0
+water,% of area equipped for full control irrigation actually irrigated,%,2021,2023,3,1,True,89.510855349,89.510855349
+water,% of area equipped for irrigation by direct use of  treated municipal wastewater,%,2021,2023,3,1,True,0.928590113,0.928590113
+water,% of area equipped for irrigation by groundwater ,%,2021,2023,3,1,True,5.953439707,5.953439707
+water,% of area equipped for irrigation by mixed surface water and groundwater,%,2021,2023,3,1,True,0.1,0.1
+water,% of area equipped for irrigation by surface water,%,2021,2023,3,1,True,74.365681402,74.365681402
+water,% of area equipped for irrigation drained,%,2021,2023,3,1,True,79.100183102,79.100183102
+water,% of irrigation potential equipped for irrigation,%,2021,2023,3,1,True,86.49321267,86.49321267
+water,% of the area equipped for irrigation actually irrigated,%,2021,2023,3,1,True,89.510855349,89.510855349
+water,% of the cultivated area equipped for irrigation,%,2021,2023,3,2,False,94.208969936,94.839990077
+water,% of total country area cultivated,%,2021,2023,3,2,False,4.025163513,4.05212442
+water,% of total cultivated area drained,%,2021,2023,3,2,False,74.519467718,75.018605805
+water,% of total grain production irrigated,%,2000,2023,24,1,True,100.0,100.0
+water,Agricultural water withdrawal,10^9 m3/year,2000,2023,24,17,False,59.0,67.0
+water,Agricultural water withdrawal as % of total renewable water resources,%,2021,2023,3,1,True,106.695652174,106.695652174
+water,Agricultural water withdrawal as % of total water withdrawal,%,2021,2023,3,1,True,79.161290323,79.161290323
+water,Agricultural water withdrawal per capita,m3/person/year,2021,2023,3,3,False,535.640518211,552.916855869
+water,"Agriculture, value added to GDP",USD,2021,2023,3,3,False,35149528463.0,48710596778.0
+water,Arable land area,feddan,2021,2023,3,2,False,7326183.149999999,7388087.85
+water,Area equipped for full control irrigation: actually irrigated,feddan,2021,2023,3,1,True,8147610.899999999,8147610.899999999
+water,Area equipped for full control irrigation: localized irrigation,feddan,2021,2023,3,1,True,1185073.343351662,1185073.343351662
+water,Area equipped for full control irrigation: sprinkler irrigation,feddan,2021,2023,3,1,True,1033787.3846258672,1033787.3846258672
+water,Area equipped for full control irrigation: surface irrigation,feddan,2021,2023,3,1,True,6883511.12202247,6883511.12202247
+water,Area equipped for full control irrigation: total,feddan,2000,2023,24,17,False,8055044.85499947,9102371.85
+water,Area equipped for irrigation by direct use of treated municipal wastewater,feddan,2000,2023,24,4,False,84523.72499999999,99999.9
+water,Area equipped for irrigation by groundwater,feddan,2021,2023,3,1,True,541904.22,541904.22
+water,Area equipped for irrigation by surface water,feddan,2021,2023,3,1,True,6769040.85,6769040.85
+water,Area equipped for irrigation drained,feddan,2021,2023,3,1,True,7199992.8,7199992.8
+water,Area equipped for irrigation: actually irrigated,feddan,2000,2023,24,3,False,8054489.300000264,8147610.899999999
+water,Area equipped for irrigation: total,feddan,2021,2023,3,1,True,9102371.85,9102371.85
+water,Dependency ratio,%,2000,2023,24,1,True,98.260869565,98.260869565
+water,Desalinated water produced,10^9 m3/year,2021,2023,3,1,True,0.1,0.1
+water,Direct use of agricultural drainage water,10^9 m3/year,2021,2023,3,1,True,11.9,11.9
+water,Direct use of treated municipal wastewater,10^9 m3/year,2021,2023,3,1,True,1.2,1.2
+water,Environmental Flow Requirements,10^9 m3/year,2021,2023,3,1,True,2.6,2.6
+water,Fresh groundwater withdrawal,10^9 m3/year,2021,2023,3,1,True,6.5,6.5
+water,Fresh surface water withdrawal,10^9 m3/year,2021,2023,3,1,True,55.5,55.5
+water,GDP per capita,USD/person,2021,2023,3,3,False,2895.074498744,3838.478824335
+water,Groundwater produced internally,10^9 m3/year,2021,2023,3,1,True,0.5,0.5
+water,Groundwater: accounted inflow,10^9 m3/year,2021,2023,3,1,True,1.0,1.0
+water,Groundwater: accounted outflow to other countries,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Groundwater: entering the country (total),10^9 m3/year,2021,2023,3,1,True,1.0,1.0
+water,Groundwater: leaving the country to other countries (total),10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Harvested irrigated permanent crop area: Bananas,feddan,2002,2023,22,1,True,57523.75199999999,57523.75199999999
+water,Harvested irrigated permanent crop area: Citrus,feddan,2002,2023,22,9,False,346190.13,373809.15
+water,Harvested irrigated permanent crop area: Grapes,feddan,2002,2023,22,1,True,152380.8,152380.8
+water,Harvested irrigated permanent crop area: Olives,feddan,2002,2023,22,1,True,119047.5,119047.5
+water,Harvested irrigated permanent crop area: Other crops,feddan,2000,2023,24,1,True,911903.85,911903.85
+water,Harvested irrigated permanent crop area: Other fruits,feddan,2002,2023,22,9,False,487380.4649999999,1254760.65
+water,Harvested irrigated permanent crop area: Total,feddan,2000,2023,24,11,False,1108199.9499989415,1899998.1
+water,Harvested irrigated temporary crop area: Barley,feddan,2000,2023,24,3,False,210147.9379994709,229047.39
+water,Harvested irrigated temporary crop area: Cotton,feddan,2000,2023,24,11,False,369047.25,745898.725000529
+water,Harvested irrigated temporary crop area: Flowers,feddan,2002,2023,22,1,True,62023.7475,62023.7475
+water,Harvested irrigated temporary crop area: Fodder,feddan,2000,2023,24,11,False,2219045.4,2847616.2
+water,Harvested irrigated temporary crop area: Groundnuts,feddan,2002,2023,22,9,False,90476.1,141047.478
+water,Harvested irrigated temporary crop area: Leguminous crops,feddan,2000,2023,24,11,False,233333.1,390475.8
+water,Harvested irrigated temporary crop area: Maize,feddan,2000,2023,24,11,False,1971188.505,2207140.65
+water,Harvested irrigated temporary crop area: Millet,feddan,2000,2023,24,1,True,355952.025,355952.025
+water,Harvested irrigated temporary crop area: Other cereals,feddan,2000,2023,24,11,False,835713.45,1637617.4099999997
+water,Harvested irrigated temporary crop area: Other crops,feddan,2000,2023,24,11,False,157142.69999999998,678544.2950002645
+water,Harvested irrigated temporary crop area: Other roots and tubers,feddan,2002,2023,22,9,False,7145.230949999999,376190.1
+water,Harvested irrigated temporary crop area: Potatoes,feddan,2002,2023,22,1,True,196642.6605,196642.6605
+water,Harvested irrigated temporary crop area: Rice,feddan,2000,2023,24,11,False,1076189.4,1547617.4999999998
+water,Harvested irrigated temporary crop area: Sesame,feddan,2002,2023,22,9,False,66666.59999999999,72095.166
+water,Harvested irrigated temporary crop area: Sorghum,feddan,2002,2023,22,1,True,371904.39,371904.39
+water,Harvested irrigated temporary crop area: Soybeans,feddan,2002,2023,22,1,True,14080.938299999998,14080.938299999998
+water,Harvested irrigated temporary crop area: Sugar beet,feddan,2002,2023,22,9,False,153809.36999999997,385713.9
+water,Harvested irrigated temporary crop area: Sugarcane,feddan,2000,2023,24,11,False,311692.80999973544,323333.01
+water,Harvested irrigated temporary crop area: Sunflower,feddan,2002,2023,22,1,True,36880.9155,36880.9155
+water,Harvested irrigated temporary crop area: Sweet potatoes,feddan,2002,2023,22,1,True,19971.4086,19971.4086
+water,Harvested irrigated temporary crop area: Total,feddan,2000,2023,24,11,False,12900780.749999208,13188082.05
+water,Harvested irrigated temporary crop area: Vegetables,feddan,2000,2023,24,11,False,1090237.005,1847617.2
+water,Harvested irrigated temporary crop area: Wheat,feddan,2000,2023,24,11,False,2387987.0300010582,3002377.95
+water,Industrial water withdrawal,10^9 m3/year,2000,2023,24,13,False,1.2,5.4
+water,Industrial water withdrawal as % of total water withdrawal,%,2021,2023,3,1,True,6.967741936,6.967741936
+water,Industrial water withdrawal per capita,m3/person/year,2021,2023,3,3,False,47.146842679,48.667498316
+water,Irrigated cropping intensity,%,2000,2023,24,11,False,173.904618012,185.067212157
+water,Irrigation potential,feddan,2021,2023,3,1,True,10523799.0,10523799.0
+water,Irrigation water requirement,10^9 m3/year,2002,2023,22,1,True,45.11,45.11
+water,Long-term average annual precipitation in depth,mm/year,2000,2023,24,1,True,18.1,18.1
+water,Long-term average annual precipitation in volume,10^9 m3/year,2000,2023,24,1,True,18.126245,18.126245
+water,Municipal water withdrawal,10^9 m3/year,2000,2023,24,18,False,5.3,10.75
+water,Municipal water withdrawal as % of total withdrawal,%,2021,2023,3,1,True,13.870967742,13.870967742
+water,Municipal water withdrawal per capita (total population),m3/person/year,2021,2023,3,3,False,93.857140518,96.884371648
+water,National Rainfall Index (NRI),mm/year,2021,2023,3,1,True,106.6,106.6
+water,Non-irrigated cultivated area drained,feddan,2021,2023,3,1,True,0.0,0.0
+water,Overlap between surface water and groundwater,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Overlap: between surface water and groundwater,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Permanent crops area,feddan,2021,2023,3,2,False,2271426.3,2273807.25
+water,Population density,inhabitants/km2,2021,2023,3,3,False,110.796353288,114.369935094
+water,Rural population,inhabitants,2021,2023,3,3,False,59819360.0,61519029.0
+water,SDG 6.4.1. Industrial Water Use Efficiency,US$/m3,2021,2023,3,3,False,21.963029163,25.680752909
+water,SDG 6.4.1. Irrigated Agriculture Water Use Efficiency,US$/m3,2021,2023,3,3,False,0.765584797,0.785249161
+water,SDG 6.4.1. Services Water Use Efficiency,US$/m3,2021,2023,3,3,False,20.929354814,22.773842996
+water,SDG 6.4.1. Water Use Efficiency,US$/m3,2021,2023,3,3,False,5.039478052,5.569934373
+water,SDG 6.4.2. Agricultural Sector Contribution to Water Stress,%,2021,2023,3,1,True,89.398907104,89.398907104
+water,SDG 6.4.2. Industrial Sector Contribution to Water Stress,%,2021,2023,3,1,True,7.868852459,7.868852459
+water,SDG 6.4.2. Municipal Sector Contribution to Water Stress,%,2021,2023,3,1,True,15.664845173,15.664845173
+water,SDG 6.4.2. Water Stress,%,2000,2023,24,17,False,103.879781421,116.848816029
+water,Surface water produced internally,10^9 m3/year,2021,2023,3,1,True,0.5,0.5
+water,Surface water: accounted flow of border rivers,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Surface water: accounted inflow,10^9 m3/year,2021,2023,3,1,True,55.5,55.5
+water,Surface water: entering the country (total),10^9 m3/year,2000,2023,24,1,True,84.0,84.0
+water,Surface water: inflow not submitted to treaties,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Surface water: inflow secured through treaties,10^9 m3/year,2021,2023,3,1,True,55.5,55.5
+water,Surface water: inflow submitted to treaties,10^9 m3/year,2021,2023,3,1,True,84.0,84.0
+water,Surface water: leaving the country to other countries (total),10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Surface water: outflow to other countries not submitted to treaties,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Surface water: outflow to other countries secured through treaties,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Surface water: outflow to other countries submitted to treaties,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Surface water: total external renewable,10^9 m3/year,2021,2023,3,1,True,55.5,55.5
+water,Surface water: total flow of border rivers,10^9 m3/year,2021,2023,3,1,True,0.0,0.0
+water,Total agricultural water managed area,feddan,2021,2023,3,1,True,9102371.85,9102371.85
+water,Total cultivated area drained,feddan,2021,2023,3,1,True,7199992.8,7199992.8
+water,Total freshwater withdrawal,10^9 m3/year,2021,2023,3,1,True,62.0,62.0
+water,Total harvested irrigated crop area (full control irrigation),feddan,2000,2023,24,11,False,14007128.85,15078556.35
+water,Total internal renewable water resources (IRWR),10^9 m3/year,2021,2023,3,1,True,1.0,1.0
+water,Total internal renewable water resources per capita,m3/person/year,2021,2023,3,3,False,8.730896792,9.012499688
+water,Total population,inhabitants,2021,2023,3,3,False,110957008.0,114535771.5
+water,Total renewable groundwater,10^9 m3/year,2021,2023,3,1,True,1.5,1.5
+water,Total renewable surface water,10^9 m3/year,2021,2023,3,1,True,56.0,56.0
+water,Total renewable water resources,10^9 m3/year,2000,2023,24,1,True,57.5,57.5
+water,Total renewable water resources per capita,m3/person/year,2000,2023,24,24,False,502.026565561,786.773621174
+water,Total water withdrawal,10^9 m3/year,2000,2023,24,18,False,68.3,78.0
+water,Total water withdrawal per capita,m3/person/year,2021,2023,3,3,False,676.644501408,698.468725833
+water,Urban population,inhabitants,2021,2023,3,3,False,44872827.0,46597953.0
+water,Water resources: total external renewable,10^9 m3/year,2000,2023,24,1,True,56.5,56.5
+economic,Access to electricity (% of population),,2000,2023,24,14,False,97.4,100.0
+economic,Agricultural land (% of land area),,2000,2023,24,23,False,3.30604249334471,4.07654829474107
+economic,Agricultural raw materials exports (% of merchandise exports),,2000,2023,24,24,False,1.0274185998013,8.10838056593754
+economic,Agricultural raw materials imports (% of merchandise imports),,2000,2023,24,24,False,2.11109100782752,5.17280160624093
+economic,"Agriculture, forestry, and fishing, value added (% of GDP)",,2000,2023,24,24,False,10.6003111645036,15.5380770361658
+economic,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",,2000,2023,24,24,False,23277008304.773,49461582153.7092
+economic,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",,2000,2022,23,18,False,79.16129032,86.38360176
+economic,"Annual freshwater withdrawals, domestic (% of total freshwater withdrawal)",,2000,2022,23,18,False,7.75988287,14.10169492
+economic,"Annual freshwater withdrawals, industry (% of total freshwater withdrawal)",,2000,2022,23,18,False,1.623815968,6.967741936
+economic,"Annual freshwater withdrawals, total (% of internal resources)",,2000,2022,23,18,False,5703.0,7750.0
+economic,"Annual freshwater withdrawals, total (billion cubic meters)",,2000,2022,23,18,False,57.03,77.5
+economic,Arable land (hectares),,2000,2023,24,23,False,2563000.0,3365000.0
+economic,Electric power consumption (kWh per capita),,2000,2023,24,24,False,920.128329208632,1611.55078667589
+economic,Electricity production from hydroelectric sources (% of total),,2000,2023,24,24,False,6.47179080340524,18.1671909896496
+economic,Electricity production from natural gas sources (% of total),,2000,2023,24,24,False,70.9709994682251,86.5516559565002
+economic,Electricity production from oil sources (% of total),,2000,2023,24,24,False,1.08749382105783,20.5388652246077
+economic,"Electricity production from oil, gas and coal sources (% of total)",,2000,2023,24,24,False,81.5674455464566,92.0498581149116
+economic,"Electricity production from renewable sources, excluding hydroelectric (% of total)",,2000,2021,22,22,False,-1.2753078822655,5.13248677350746
+economic,Employment in agriculture (% of total employment) (modeled ILO estimate),,2000,2023,24,24,False,18.2880136371241,32.7708615696754
+economic,"Energy imports, net (% of energy use)",,2000,2023,24,24,False,-23.171586326496,20.2563785795628
+economic,Energy use (kg of oil equivalent per capita),,2000,2023,24,24,False,569.881356092312,928.394947427079
+economic,Exports of goods and services (% of GDP),,2000,2023,24,24,False,10.3454639403557,33.0429927414852
+economic,Fertilizer consumption (kilograms per hectare of arable land),,2000,2023,24,23,False,449.743305962156,600.078033554428
+economic,Food imports (% of merchandise imports),,2000,2023,24,24,False,17.5098909058737,27.8437606403488
+economic,Food production index (2014-2016 = 100),,2000,2022,23,23,False,68.8,109.2
+economic,GDP (current US$),,2000,2023,24,24,False,78782467532.4675,476747720364.741
+economic,GDP growth (annual %),,2000,2023,24,24,False,1.7645719480604,7.15628356711522
+economic,GDP per capita (current US$),,2000,2023,24,24,False,991.255689145252,4233.30783744856
+economic,Imports of goods and services (% of GDP),,2000,2023,24,24,False,19.295823265447,38.6376326074818
+economic,"Industry (including construction), value added (% of GDP)",,2000,2023,24,24,False,30.7518670979123,39.8903239436619
+economic,"Inflation, consumer prices (annual %)",,2000,2023,24,24,False,2.26975720475955,33.8847763115546
+economic,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,,2000,2022,23,18,False,103.8797814,141.1657559
+economic,Merchandise trade (% of GDP),,2000,2023,24,24,False,18.8251212712573,45.8216638749302
+economic,Population growth (annual %),,2000,2023,24,24,False,1.48609697540294,2.30526364315625
+economic,"Population, total",,2000,2023,24,24,False,73083284.0,114535772.0
+economic,Renewable energy consumption (% of total final energy consumption),,2000,2021,22,17,False,4.9,8.3
+economic,Renewable internal freshwater resources per capita (cubic meters),,2000,2022,23,23,False,8.87955548945219,13.6830194986859
+economic,"Renewable internal freshwater resources, total (billion cubic meters)",,2000,2022,23,1,True,1.0,1.0
+economic,"Services, value added (% of GDP)",,2000,2023,24,24,False,44.6899951432734,54.4832841219458
+economic,Urban population (% of total population),,2000,2023,24,24,False,42.4486008687179,42.9729991680104
+electricity_export,Biomass and waste (billion kWh),billion kWh,2000,2023,24,18,False,232.5,350.0
+electricity_export,Biomass and waste (million kW),million kW,2000,2023,24,4,False,0.067,0.131
+electricity_export,Capacity (million kW),million kW,2000,2023,24,23,False,17.0626,62.527
+electricity_export,Coal (billion kWh),billion kWh,2000,2023,24,1,True,0.0,0.0
+electricity_export,Fossil fuels (billion kWh),billion kWh,2000,2023,24,24,False,64309.0,187679.805
+electricity_export,Fossil fuels (million kW),million kW,2000,2023,24,22,False,14.181,55.818
+electricity_export,Generation (billion kWh),billion kWh,2000,2023,24,24,False,78241.8,213457.805
+electricity_export,Geothermal (billion kWh),billion kWh,2000,2023,24,1,True,0.0,0.0
+electricity_export,Geothermal (million kW),million kW,2000,2023,24,1,True,0.0,0.0
+electricity_export,Hydroelectric pumped storage (billion kWh),billion kWh,2000,2022,23,1,True,0.0,0.0
+electricity_export,Hydroelectric pumped storage (million kW),million kW,2000,2023,24,1,True,0.0,0.0
+electricity_export,Hydroelectricity (billion kWh),billion kWh,2000,2023,24,22,False,12518.0,15458.0
+electricity_export,Hydroelectricity (million kW),million kW,2000,2023,24,8,False,2.678,2.842
+electricity_export,Natural gas (billion kWh),billion kWh,2000,2023,24,24,False,56743.0,175095.0
+electricity_export,Non-hydroelectric renewables (billion kWh),billion kWh,2000,2023,24,24,False,372.8,11054.0
+electricity_export,Non-hydroelectric renewables (million kW),million kW,2000,2023,24,19,False,0.1361,3.877
+electricity_export,Nuclear (billion kWh),billion kWh,2000,2023,24,1,True,0.0,0.0
+electricity_export,Nuclear (million kW),million kW,2000,2023,24,1,True,0.0,0.0
+electricity_export,Oil (billion kWh),billion kWh,2000,2023,24,24,False,2200.0,38237.0
+electricity_export,Other gases (billion kWh),billion kWh,2000,2023,24,1,True,0.0,0.0
+electricity_export,Renewables (billion kWh),billion kWh,2000,2023,24,24,False,13174.2,26512.0
+electricity_export,Renewables (million kW),million kW,2000,2023,24,20,False,2.8145,6.709
+electricity_export,Solar (billion kWh),billion kWh,2000,2023,24,15,False,0.2,4945.0
+electricity_export,Solar (million kW),million kW,2000,2023,24,17,False,0.0001,1.856
+electricity_export,"Solar, tide, wave, fuel cell (billion kWh)",billion kWh,2000,2023,24,15,False,0.2,4945.0
+electricity_export,"Solar, tide, wave, fuel cell (million kW)",million kW,2000,2023,24,17,False,0.0001,1.856
+electricity_export,Tide and wave (billion kWh),billion kWh,2000,2023,24,1,True,0.0,0.0
+electricity_export,Tide and wave (million kW),million kW,2000,2023,24,1,True,0.0,0.0
+electricity_export,Wind (billion kWh),billion kWh,2000,2023,24,24,False,137.0,5837.0
+electricity_export,Wind (million kW),million kW,2000,2023,24,14,False,0.069,1.89
+agriculture,area_feddan,feddan,2000,2023,24,1645,False,9.524,3651432.551
+agriculture,yield_kg_per_feddan,kg/feddan,2000,2023,24,1732,False,343.644,50966.496
+agriculture,production_ton,Ton,2000,2023,24,1726,False,9.0,17014272.0
+electricity_sources,Bioenergy,TWh,2000,2023,24,1,False,0.0,0.0
+electricity_sources,Coal,TWh,2000,2023,24,1,False,0.0,0.0
+electricity_sources,Gas,TWh,2000,2023,24,24,False,42.19,183.07
+electricity_sources,Hydro,TWh,2000,2023,24,24,False,12.64,15.1
+electricity_sources,Other fossil,TWh,2000,2023,24,24,False,4.85,36.41
+electricity_sources,Solar,TWh,2000,2023,24,14,False,0.0,5.0
+electricity_sources,Wind,TWh,2000,2023,24,24,False,0.08,5.94
+electricity_sources,total_twh,TWh,2000,2023,24,24,False,73.32,221.92
+electricity_sources,renewable_twh,TWh,2000,2023,24,24,False,13.15,25.970000000000002
+climate,t2m,ERA5 annual mean (see README),2000,2023,24,24,False,294.40906333333334,296.75036083333333
+climate,swvl1,ERA5 annual mean (see README),2000,2023,24,24,False,0.0073856842916666,0.013032039875
+climate,slhf,ERA5 annual mean (see README),2000,2023,24,24,False,-4987616.68,-2319197.65
+climate,ssrd,ERA5 annual mean (see README),2000,2023,24,24,False,164135843.0,275589158.0
+climate,pev,ERA5 annual mean (see README),2000,2023,24,24,False,-0.0834731171,-0.0423049712
+climate,ro,ERA5 annual mean (see README),2000,2023,24,24,False,1.78335953e-06,8.08554917e-06
+climate,sro,ERA5 annual mean (see README),2000,2023,24,24,False,1.6074654036e-06,6.9424122509e-06
+climate,e,ERA5 annual mean (see README),2000,2023,24,24,False,-0.00199440778,-0.000927382262
+climate,u10,ERA5 annual mean (see README),2000,2023,24,24,False,0.0566620344999999,0.44722453875
+climate,v10,ERA5 annual mean (see README),2000,2023,24,24,False,-2.594167825,-1.9443786283333333
+climate,tp,ERA5 annual mean (see README),2000,2023,24,24,False,3.520225547,11.46049907
+climate,t2m_celsius,ERA5 annual mean (see README),2000,2023,24,24,False,21.25906333333336,23.600360833333355
