@@ -1,0 +1,902 @@
+{
+  "yield": {
+    "task": "yield",
+    "target": "yield_kg_per_feddan",
+    "target_definition": "log growth log(target_t/target_{t-1}) is modelled; level = last year's value x exp(growth). Reported metrics are in original units (kg/feddan).",
+    "n_rows": 1575,
+    "n_crops": 75,
+    "years_used": [
+      2003,
+      2023
+    ],
+    "walk_forward_years": [
+      2012,
+      2020
+    ],
+    "train_period_final_test_fit": "<= 2020",
+    "validation_period": "walk-forward 2012-2020 (fixed split 2018-2020 is inside it)",
+    "test_period": "2021-2023",
+    "candidates": [
+      {
+        "candidate": "persistence",
+        "feature_set": "-",
+        "algorithm": "persistence",
+        "wf_log_rmse": 0.1151354004311793,
+        "test_n": 225,
+        "test_MAE": 601.0353066666667,
+        "test_RMSE": 1498.0264249370236,
+        "test_R2": 0.9518431722133807,
+        "test_MAPE_pct": 8.617887727417516,
+        "test_log_rmse": 0.14535376933409075
+      },
+      {
+        "candidate": "mean3",
+        "feature_set": "-",
+        "algorithm": "mean3",
+        "wf_log_rmse": 0.12456618886790921,
+        "test_n": 225,
+        "test_MAE": 572.7624000000001,
+        "test_RMSE": 1037.6556202754577,
+        "test_R2": 0.9768939660104677,
+        "test_MAPE_pct": 9.03189049549677,
+        "test_log_rmse": 0.1443436799853889
+      },
+      {
+        "candidate": "ridge|A_history",
+        "feature_set": "A_history",
+        "algorithm": "ridge",
+        "wf_log_rmse": 0.11551080322251113,
+        "test_n": 225,
+        "test_MAE": 579.0301385795775,
+        "test_RMSE": 1279.5274071599133,
+        "test_R2": 0.9648667676325603,
+        "test_MAPE_pct": 8.756694623214994,
+        "test_log_rmse": 0.14040821170423803
+      },
+      {
+        "candidate": "random_forest|A_history",
+        "feature_set": "A_history",
+        "algorithm": "random_forest",
+        "wf_log_rmse": 0.11816383511577755,
+        "test_n": 225,
+        "test_MAE": 585.9445033088847,
+        "test_RMSE": 1202.8264216611096,
+        "test_R2": 0.9689526282887341,
+        "test_MAPE_pct": 8.604479264737302,
+        "test_log_rmse": 0.1353932276332564
+      },
+      {
+        "candidate": "hist_gradient_boosting|A_history",
+        "feature_set": "A_history",
+        "algorithm": "hist_gradient_boosting",
+        "wf_log_rmse": 0.11732726941170829,
+        "test_n": 225,
+        "test_MAE": 575.50914125362,
+        "test_RMSE": 1154.2896824997915,
+        "test_R2": 0.9714077356774773,
+        "test_MAPE_pct": 8.535718813333567,
+        "test_log_rmse": 0.13436552985606462
+      },
+      {
+        "candidate": "xgboost|A_history",
+        "feature_set": "A_history",
+        "algorithm": "xgboost",
+        "wf_log_rmse": 0.12565872903666878,
+        "test_n": 225,
+        "test_MAE": 552.0022931599633,
+        "test_RMSE": 1132.4042030939772,
+        "test_R2": 0.9724816830933389,
+        "test_MAPE_pct": 8.389615018821273,
+        "test_log_rmse": 0.13277915778301996
+      },
+      {
+        "candidate": "ridge|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "ridge",
+        "wf_log_rmse": 0.12004371903683464,
+        "test_n": 225,
+        "test_MAE": 660.6393336100435,
+        "test_RMSE": 1380.3503205133766,
+        "test_R2": 0.959111840382177,
+        "test_MAPE_pct": 10.648675512871913,
+        "test_log_rmse": 0.1529959200118148
+      },
+      {
+        "candidate": "random_forest|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "random_forest",
+        "wf_log_rmse": 0.11595586207698787,
+        "test_n": 225,
+        "test_MAE": 578.7018443671178,
+        "test_RMSE": 1144.7679736688451,
+        "test_R2": 0.9718775039502456,
+        "test_MAPE_pct": 8.655511083599176,
+        "test_log_rmse": 0.13609167265932987
+      },
+      {
+        "candidate": "hist_gradient_boosting|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "hist_gradient_boosting",
+        "wf_log_rmse": 0.11789628263391697,
+        "test_n": 225,
+        "test_MAE": 577.2982399292334,
+        "test_RMSE": 1222.5298748745008,
+        "test_R2": 0.9679271255677327,
+        "test_MAPE_pct": 8.630814374290567,
+        "test_log_rmse": 0.13535037298411676
+      },
+      {
+        "candidate": "xgboost|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "xgboost",
+        "wf_log_rmse": 0.1229715160492983,
+        "test_n": 225,
+        "test_MAE": 566.529678105615,
+        "test_RMSE": 1098.7621396940049,
+        "test_R2": 0.9740924529632811,
+        "test_MAPE_pct": 8.73358832166117,
+        "test_log_rmse": 0.13596938420306356
+      }
+    ],
+    "baseline_persistence_test": {
+      "MAE": 601.0353066666667,
+      "RMSE": 1498.0264249370236,
+      "R2": 0.9518431722133807,
+      "MAPE_pct": 8.617887727417516
+    },
+    "feature_sets": {
+      "A_history": [
+        "yield_mom1",
+        "yield_dev3",
+        "prod_mom1",
+        "area_mom1",
+        "log_y_lag1"
+      ],
+      "B_history_plus_context": [
+        "yield_mom1",
+        "yield_dev3",
+        "prod_mom1",
+        "area_mom1",
+        "log_y_lag1",
+        "t2m_celsius_lag1",
+        "tp_lag1",
+        "swvl1_lag1",
+        "pev_lag1",
+        "agri_withdrawal_bcm_lag1",
+        "trwr_per_capita_m3_lag1",
+        "water_stress_pct_lag1",
+        "gdp_per_capita_usd_lag1"
+      ]
+    },
+    "seconds": 15.9,
+    "selected": "persistence",
+    "ml_adopted": false,
+    "ml_challenger": "ridge|A_history",
+    "ml_beats_baseline_walk_forward": false,
+    "ml_beats_baseline_on_test": true,
+    "best_baseline": "persistence",
+    "confirmed": false,
+    "selection_note": "NOT adopted: no ML candidate beat the best baseline (persistence) in walk-forward selection. The baseline is the declared model; ML models are kept only as sensitivity/challenger models and are NOT claimed to be better.",
+    "context_training_ranges": {
+      "t2m_celsius_lag1": [
+        21.57122750000002,
+        23.600360833333355
+      ],
+      "tp_lag1": [
+        3.520225547,
+        11.46049907
+      ],
+      "swvl1_lag1": [
+        0.0073856842916666,
+        0.013032039875
+      ],
+      "pev_lag1": [
+        -0.0834731171,
+        -0.0704288163
+      ],
+      "agri_withdrawal_bcm_lag1": [
+        60.6,
+        67.0
+      ],
+      "trwr_per_capita_m3_lag1": [
+        510.57444291,
+        754.205809019
+      ],
+      "water_stress_pct_lag1": [
+        104.95324833,
+        116.848816029
+      ],
+      "gdp_per_capita_usd_lag1": [
+        991.255689145252,
+        4233.30783744856
+      ]
+    },
+    "artifacts": {
+      "selected": {
+        "candidate": "persistence",
+        "type": "baseline"
+      },
+      "sensitivity": {
+        "candidate": "random_forest|B_history_plus_context",
+        "type": "ml",
+        "file": "yield_sensitivity.joblib",
+        "test_metrics": {
+          "n": 225.0,
+          "MAE": 578.7018443671178,
+          "RMSE": 1144.7679736688451,
+          "R2": 0.9718775039502456,
+          "MAPE_pct": 8.655511083599176,
+          "log_rmse": 0.13609167265932987
+        }
+      },
+      "challenger": {
+        "candidate": "ridge|A_history",
+        "type": "ml",
+        "file": "yield_challenger.joblib",
+        "test_metrics": {
+          "n": 225.0,
+          "MAE": 579.0301385795775,
+          "RMSE": 1279.5274071599133,
+          "R2": 0.9648667676325603,
+          "MAPE_pct": 8.756694623214994,
+          "log_rmse": 0.14040821170423803
+        }
+      }
+    },
+    "unseen_crop_check": {
+      "model": {
+        "n": 450,
+        "MAE": 534.5783865781026,
+        "RMSE": 1347.264357499113,
+        "R2": 0.9602402529467904,
+        "MAPE_pct": 8.477728904135457,
+        "log_rmse": 0.14190926308818286
+      },
+      "persistence": {
+        "n": 450,
+        "MAE": 495.04317333333324,
+        "RMSE": 1437.9421057369452,
+        "R2": 0.9547080756111193,
+        "MAPE_pct": 7.171467559982434,
+        "log_rmse": 0.13971866019269735
+      },
+      "n_crops": 75,
+      "algorithm": "ridge"
+    }
+  },
+  "production": {
+    "task": "production",
+    "target": "production_ton",
+    "target_definition": "log growth log(target_t/target_{t-1}) is modelled; level = last year's value x exp(growth). Reported metrics are in original units (tons).",
+    "n_rows": 1575,
+    "n_crops": 75,
+    "years_used": [
+      2003,
+      2023
+    ],
+    "walk_forward_years": [
+      2012,
+      2020
+    ],
+    "train_period_final_test_fit": "<= 2020",
+    "validation_period": "walk-forward 2012-2020 (fixed split 2018-2020 is inside it)",
+    "test_period": "2021-2023",
+    "candidates": [
+      {
+        "candidate": "persistence",
+        "feature_set": "-",
+        "algorithm": "persistence",
+        "wf_log_rmse": 0.26846170446316353,
+        "test_n": 225,
+        "test_MAE": 143299.77835555555,
+        "test_RMSE": 403561.0612634241,
+        "test_R2": 0.980157540007747,
+        "test_MAPE_pct": 20.986957665862622,
+        "test_log_rmse": 0.3635097151456338
+      },
+      {
+        "candidate": "mean3",
+        "feature_set": "-",
+        "algorithm": "mean3",
+        "wf_log_rmse": 0.30867121518946616,
+        "test_n": 225,
+        "test_MAE": 141134.73625185186,
+        "test_RMSE": 380991.9228956984,
+        "test_R2": 0.9823148584702102,
+        "test_MAPE_pct": 23.63228563922601,
+        "test_log_rmse": 0.38632821305155374
+      },
+      {
+        "candidate": "ridge|A_history",
+        "feature_set": "A_history",
+        "algorithm": "ridge",
+        "wf_log_rmse": 0.27309724594935153,
+        "test_n": 225,
+        "test_MAE": 144735.16431762278,
+        "test_RMSE": 424444.06789638306,
+        "test_R2": 0.9780508382582012,
+        "test_MAPE_pct": 20.546392221438488,
+        "test_log_rmse": 0.3466760667339164
+      },
+      {
+        "candidate": "random_forest|A_history",
+        "feature_set": "A_history",
+        "algorithm": "random_forest",
+        "wf_log_rmse": 0.2694008236249497,
+        "test_n": 225,
+        "test_MAE": 142790.95332391336,
+        "test_RMSE": 411707.79716100305,
+        "test_R2": 0.9793483295374683,
+        "test_MAPE_pct": 20.603968269190183,
+        "test_log_rmse": 0.3637037888556095
+      },
+      {
+        "candidate": "hist_gradient_boosting|A_history",
+        "feature_set": "A_history",
+        "algorithm": "hist_gradient_boosting",
+        "wf_log_rmse": 0.27173894876533494,
+        "test_n": 225,
+        "test_MAE": 148777.27055917375,
+        "test_RMSE": 421349.5937168183,
+        "test_R2": 0.978369719000202,
+        "test_MAPE_pct": 20.635308780609492,
+        "test_log_rmse": 0.3554367094859416
+      },
+      {
+        "candidate": "xgboost|A_history",
+        "feature_set": "A_history",
+        "algorithm": "xgboost",
+        "wf_log_rmse": 0.24549387146341106,
+        "test_n": 225,
+        "test_MAE": 139550.08964934497,
+        "test_RMSE": 387706.82054737903,
+        "test_R2": 0.9816859715371178,
+        "test_MAPE_pct": 20.810833929698397,
+        "test_log_rmse": 0.3712065154530616
+      },
+      {
+        "candidate": "ridge|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "ridge",
+        "wf_log_rmse": 0.27945486458030516,
+        "test_n": 225,
+        "test_MAE": 150928.2720609364,
+        "test_RMSE": 444358.6978241118,
+        "test_R2": 0.9759428390784632,
+        "test_MAPE_pct": 20.863864799939368,
+        "test_log_rmse": 0.3528594085270245
+      },
+      {
+        "candidate": "random_forest|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "random_forest",
+        "wf_log_rmse": 0.2718522272521946,
+        "test_n": 225,
+        "test_MAE": 140041.54646908471,
+        "test_RMSE": 402049.6872749519,
+        "test_R2": 0.9803058854466788,
+        "test_MAPE_pct": 20.582213647906443,
+        "test_log_rmse": 0.3593936394423987
+      },
+      {
+        "candidate": "hist_gradient_boosting|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "hist_gradient_boosting",
+        "wf_log_rmse": 0.2731170449213946,
+        "test_n": 225,
+        "test_MAE": 151175.99853668167,
+        "test_RMSE": 436962.07243153086,
+        "test_R2": 0.9767370660508767,
+        "test_MAPE_pct": 20.736492167677305,
+        "test_log_rmse": 0.35843824314561035
+      },
+      {
+        "candidate": "xgboost|B_history_plus_context",
+        "feature_set": "B_history_plus_context",
+        "algorithm": "xgboost",
+        "wf_log_rmse": 0.2641045412378201,
+        "test_n": 225,
+        "test_MAE": 138482.45007326148,
+        "test_RMSE": 385917.40033301886,
+        "test_R2": 0.9818546343736183,
+        "test_MAPE_pct": 21.169150421261484,
+        "test_log_rmse": 0.36638573734746804
+      }
+    ],
+    "baseline_persistence_test": {
+      "MAE": 143299.77835555555,
+      "RMSE": 403561.0612634241,
+      "R2": 0.980157540007747,
+      "MAPE_pct": 20.986957665862622
+    },
+    "feature_sets": {
+      "A_history": [
+        "prod_mom1",
+        "prod_dev3",
+        "yield_mom1",
+        "area_mom1",
+        "log_p_lag1"
+      ],
+      "B_history_plus_context": [
+        "prod_mom1",
+        "prod_dev3",
+        "yield_mom1",
+        "area_mom1",
+        "log_p_lag1",
+        "t2m_celsius_lag1",
+        "tp_lag1",
+        "swvl1_lag1",
+        "pev_lag1",
+        "agri_withdrawal_bcm_lag1",
+        "trwr_per_capita_m3_lag1",
+        "water_stress_pct_lag1",
+        "gdp_per_capita_usd_lag1"
+      ]
+    },
+    "seconds": 16.5,
+    "selected": "persistence",
+    "ml_adopted": false,
+    "ml_challenger": "xgboost|A_history",
+    "ml_beats_baseline_walk_forward": true,
+    "ml_beats_baseline_on_test": false,
+    "best_baseline": "persistence",
+    "confirmed": false,
+    "selection_note": "NOT adopted: the best ML candidate (xgboost|A_history) beat the baseline in walk-forward selection but was NOT confirmed on the 2021-2023 test years, so the baseline (persistence) is the declared model; the ML model is kept only as a challenger.",
+    "context_training_ranges": {
+      "t2m_celsius_lag1": [
+        21.57122750000002,
+        23.600360833333355
+      ],
+      "tp_lag1": [
+        3.520225547,
+        11.46049907
+      ],
+      "swvl1_lag1": [
+        0.0073856842916666,
+        0.013032039875
+      ],
+      "pev_lag1": [
+        -0.0834731171,
+        -0.0704288163
+      ],
+      "agri_withdrawal_bcm_lag1": [
+        60.6,
+        67.0
+      ],
+      "trwr_per_capita_m3_lag1": [
+        510.57444291,
+        754.205809019
+      ],
+      "water_stress_pct_lag1": [
+        104.95324833,
+        116.848816029
+      ],
+      "gdp_per_capita_usd_lag1": [
+        991.255689145252,
+        4233.30783744856
+      ]
+    },
+    "artifacts": {
+      "selected": {
+        "candidate": "persistence",
+        "type": "baseline"
+      },
+      "sensitivity": {
+        "candidate": "xgboost|B_history_plus_context",
+        "type": "ml",
+        "file": "production_sensitivity.joblib",
+        "test_metrics": {
+          "n": 225.0,
+          "MAE": 138482.45007326148,
+          "RMSE": 385917.40033301886,
+          "R2": 0.9818546343736183,
+          "MAPE_pct": 21.169150421261484,
+          "log_rmse": 0.36638573734746804
+        }
+      },
+      "challenger": {
+        "candidate": "xgboost|A_history",
+        "type": "ml",
+        "file": "production_challenger.joblib",
+        "test_metrics": {
+          "n": 225.0,
+          "MAE": 139550.08964934497,
+          "RMSE": 387706.82054737903,
+          "R2": 0.9816859715371178,
+          "MAPE_pct": 20.810833929698397,
+          "log_rmse": 0.3712065154530616
+        }
+      }
+    },
+    "unseen_crop_check": {
+      "model": {
+        "n": 450,
+        "MAE": 128666.44538151282,
+        "RMSE": 393231.52635542036,
+        "R2": 0.9797068544314151,
+        "MAPE_pct": 17.328316924022644,
+        "log_rmse": 0.2968130431536224
+      },
+      "persistence": {
+        "n": 450,
+        "MAE": 129344.50046666668,
+        "RMSE": 405524.71896641474,
+        "R2": 0.9784182142599103,
+        "MAPE_pct": 16.604637685988738,
+        "log_rmse": 0.29479178949574547
+      },
+      "n_crops": 75,
+      "algorithm": "xgboost"
+    },
+    "derived_from_yield": {
+      "yield_model": "persistence",
+      "A_area_lag1_assumption (area unknown at forecast time -> last year's area)": {
+        "n": 225,
+        "MAE": 143299.22521373924,
+        "RMSE": 403554.2167076568,
+        "R2": 0.9801582130740326,
+        "MAPE_pct": 20.99039756378826
+      },
+      "B_actual_area_oracle (area known/forecast perfectly; optimistic upper bound)": {
+        "n": 225,
+        "MAE": 112445.81577214721,
+        "RMSE": 593205.5659963246,
+        "R2": 0.9571266482509444,
+        "MAPE_pct": 8.663133706487145
+      }
+    }
+  },
+  "electricity": {
+    "total": {
+      "target": "total_twh",
+      "n_rows": 22,
+      "years_used": [
+        2002,
+        2023
+      ],
+      "walk_forward_years": [
+        2010,
+        2020
+      ],
+      "test_period": "2021-2023",
+      "candidates": [
+        {
+          "candidate": "persistence",
+          "feature_set": "-",
+          "algorithm": "persistence",
+          "wf_log_rmse": 0.04462601129566167,
+          "test_n": 3,
+          "test_MAE": 7.769999999999992,
+          "test_RMSE": 8.143486149473487,
+          "test_R2": null,
+          "test_MAPE_pct": 3.6237754095986348,
+          "test_log_rmse": 0.0391143031587418
+        },
+        {
+          "candidate": "ridge|A_history",
+          "feature_set": "A_history",
+          "algorithm": "ridge",
+          "wf_log_rmse": 0.033723768626137074,
+          "test_n": 3,
+          "test_MAE": 4.0682466409334195,
+          "test_RMSE": 4.128857284744033,
+          "test_R2": null,
+          "test_MAPE_pct": 1.8879822679101548,
+          "test_log_rmse": 0.019250099492769228
+        },
+        {
+          "candidate": "random_forest|A_history",
+          "feature_set": "A_history",
+          "algorithm": "random_forest",
+          "wf_log_rmse": 0.030719947439118336,
+          "test_n": 3,
+          "test_MAE": 4.213498049283847,
+          "test_RMSE": 5.08529272647403,
+          "test_R2": null,
+          "test_MAPE_pct": 1.9761927205517023,
+          "test_log_rmse": 0.023910658165871557
+        },
+        {
+          "candidate": "ridge|B_history_plus_context",
+          "feature_set": "B_history_plus_context",
+          "algorithm": "ridge",
+          "wf_log_rmse": 0.02763756281039174,
+          "test_n": 3,
+          "test_MAE": 4.085154789637566,
+          "test_RMSE": 5.022802498586548,
+          "test_R2": null,
+          "test_MAPE_pct": 1.9225511988329054,
+          "test_log_rmse": 0.024273949015923748
+        },
+        {
+          "candidate": "random_forest|B_history_plus_context",
+          "feature_set": "B_history_plus_context",
+          "algorithm": "random_forest",
+          "wf_log_rmse": 0.025663160221215908,
+          "test_n": 3,
+          "test_MAE": 2.9383544667790034,
+          "test_RMSE": 4.124717130559757,
+          "test_R2": null,
+          "test_MAPE_pct": 1.3911780548481056,
+          "test_log_rmse": 0.019953613763767638
+        },
+        {
+          "candidate": "drift",
+          "feature_set": "-",
+          "algorithm": "drift",
+          "wf_log_rmse": 0.03408245543952246,
+          "test_n": 3,
+          "test_MAE": 6.557629410206488,
+          "test_RMSE": 8.04400078394283,
+          "test_R2": null,
+          "test_MAPE_pct": 3.085632715668262,
+          "test_log_rmse": 0.03922514213139745
+        }
+      ],
+      "feature_sets": {
+        "A_history": [
+          "total_twh_mom1"
+        ],
+        "B_history_plus_context": [
+          "total_twh_mom1",
+          "tp_lag1",
+          "t2m_celsius_lag1",
+          "trwr_per_capita_m3_lag1",
+          "agri_withdrawal_bcm_lag1",
+          "gdp_per_capita_usd_lag1"
+        ]
+      },
+      "selected": "random_forest|B_history_plus_context",
+      "ml_adopted": true,
+      "caveat": "Only ~22 annual observations and a 3-year test window: results are indicative, not statistically strong. HistGradientBoosting/XGBoost were not evaluated because n<30.",
+      "baseline_persistence_test": {
+        "MAE": 7.769999999999992,
+        "RMSE": 8.143486149473487,
+        "R2": null,
+        "MAPE_pct": 3.6237754095986348
+      },
+      "ml_challenger": "random_forest|B_history_plus_context",
+      "ml_beats_baseline_walk_forward": true,
+      "ml_beats_baseline_on_test": true,
+      "best_baseline": "drift",
+      "confirmed": true,
+      "selection_note": "ML model adopted: it beat the best baseline in walk-forward selection AND was confirmed on the 2021-2023 test years.",
+      "artifacts": {
+        "selected": {
+          "candidate": "random_forest|B_history_plus_context",
+          "type": "ml",
+          "file": "electricity_total_selected.joblib",
+          "test_metrics": {
+            "n": 3.0,
+            "MAE": 2.9383544667790034,
+            "RMSE": 4.124717130559757,
+            "R2": null,
+            "MAPE_pct": 1.3911780548481056,
+            "log_rmse": 0.019953613763767638
+          }
+        },
+        "sensitivity": {
+          "candidate": "random_forest|B_history_plus_context",
+          "type": "ml",
+          "file": "electricity_total_sensitivity.joblib",
+          "test_metrics": {
+            "n": 3.0,
+            "MAE": 2.9383544667790034,
+            "RMSE": 4.124717130559757,
+            "R2": null,
+            "MAPE_pct": 1.3911780548481056,
+            "log_rmse": 0.019953613763767638
+          }
+        }
+      }
+    },
+    "hydro": {
+      "target": "hydro_twh",
+      "n_rows": 22,
+      "years_used": [
+        2002,
+        2023
+      ],
+      "walk_forward_years": [
+        2010,
+        2020
+      ],
+      "test_period": "2021-2023",
+      "candidates": [
+        {
+          "candidate": "persistence",
+          "feature_set": "-",
+          "algorithm": "persistence",
+          "wf_log_rmse": 0.03352737064050422,
+          "test_n": 3,
+          "test_MAE": 0.4499999999999999,
+          "test_RMSE": 0.5241183072551464,
+          "test_R2": null,
+          "test_MAPE_pct": 3.018043419529005,
+          "test_log_rmse": 0.036014211562988764
+        },
+        {
+          "candidate": "ridge|A_history",
+          "feature_set": "A_history",
+          "algorithm": "ridge",
+          "wf_log_rmse": 0.03285202326670761,
+          "test_n": 3,
+          "test_MAE": 0.4541240294649131,
+          "test_RMSE": 0.4678738012618471,
+          "test_R2": null,
+          "test_MAPE_pct": 3.0497539939423697,
+          "test_log_rmse": 0.031806590386902714
+        },
+        {
+          "candidate": "random_forest|A_history",
+          "feature_set": "A_history",
+          "algorithm": "random_forest",
+          "wf_log_rmse": 0.03117903644828301,
+          "test_n": 3,
+          "test_MAE": 0.46836157225009006,
+          "test_RMSE": 0.5193988759586149,
+          "test_R2": null,
+          "test_MAPE_pct": 3.1415341034984,
+          "test_log_rmse": 0.035586122359392944
+        },
+        {
+          "candidate": "ridge|B_history_plus_context",
+          "feature_set": "B_history_plus_context",
+          "algorithm": "ridge",
+          "wf_log_rmse": 0.1390589809687995,
+          "test_n": 3,
+          "test_MAE": 0.37388708103166896,
+          "test_RMSE": 0.3812306377899774,
+          "test_R2": null,
+          "test_MAPE_pct": 2.5164275183408003,
+          "test_log_rmse": 0.025658158315975482
+        },
+        {
+          "candidate": "random_forest|B_history_plus_context",
+          "feature_set": "B_history_plus_context",
+          "algorithm": "random_forest",
+          "wf_log_rmse": 0.034806851823658926,
+          "test_n": 3,
+          "test_MAE": 0.45048140162605027,
+          "test_RMSE": 0.45710240753953135,
+          "test_R2": null,
+          "test_MAPE_pct": 3.02894497616602,
+          "test_log_rmse": 0.030924289829258135
+        },
+        {
+          "candidate": "drift",
+          "feature_set": "-",
+          "algorithm": "drift",
+          "wf_log_rmse": 0.03354857895178314,
+          "test_n": 3,
+          "test_MAE": 0.5985255884884205,
+          "test_RMSE": 0.6931539663169778,
+          "test_R2": null,
+          "test_MAPE_pct": 4.035751452075058,
+          "test_log_rmse": 0.04579496025722305
+        }
+      ],
+      "feature_sets": {
+        "A_history": [
+          "hydro_twh_mom1"
+        ],
+        "B_history_plus_context": [
+          "hydro_twh_mom1",
+          "tp_lag1",
+          "t2m_celsius_lag1",
+          "trwr_per_capita_m3_lag1",
+          "agri_withdrawal_bcm_lag1",
+          "gdp_per_capita_usd_lag1"
+        ]
+      },
+      "selected": "persistence",
+      "ml_adopted": false,
+      "caveat": "Only ~22 annual observations and a 3-year test window: results are indicative, not statistically strong. HistGradientBoosting/XGBoost were not evaluated because n<30.",
+      "baseline_persistence_test": {
+        "MAE": 0.4499999999999999,
+        "RMSE": 0.5241183072551464,
+        "R2": null,
+        "MAPE_pct": 3.018043419529005
+      },
+      "ml_challenger": "random_forest|A_history",
+      "ml_beats_baseline_walk_forward": true,
+      "ml_beats_baseline_on_test": false,
+      "best_baseline": "persistence",
+      "confirmed": false,
+      "selection_note": "NOT adopted: the best ML candidate (random_forest|A_history) beat the baseline in walk-forward selection but was NOT confirmed on the 2021-2023 test years, so the baseline (persistence) is the declared model; the ML model is kept only as a challenger.",
+      "artifacts": {
+        "selected": {
+          "candidate": "persistence",
+          "type": "baseline"
+        },
+        "sensitivity": {
+          "candidate": "random_forest|B_history_plus_context",
+          "type": "ml",
+          "file": "electricity_hydro_sensitivity.joblib",
+          "test_metrics": {
+            "n": 3.0,
+            "MAE": 0.45048140162605027,
+            "RMSE": 0.45710240753953135,
+            "R2": null,
+            "MAPE_pct": 3.02894497616602,
+            "log_rmse": 0.030924289829258135
+          }
+        },
+        "challenger": {
+          "candidate": "random_forest|A_history",
+          "type": "ml",
+          "file": "electricity_hydro_challenger.joblib",
+          "test_metrics": {
+            "n": 3.0,
+            "MAE": 0.46836157225009006,
+            "RMSE": 0.5193988759586149,
+            "R2": null,
+            "MAPE_pct": 3.1415341034984,
+            "log_rmse": 0.035586122359392944
+          }
+        }
+      }
+    }
+  },
+  "irrigation_demand": {
+    "target": "Irrigation water requirement (10^9 m3/year)",
+    "n_obs": 22,
+    "distinct_values": 1,
+    "value": 45.11,
+    "years": [
+      2002,
+      2023
+    ],
+    "decision": "NOT SUITABLE FOR ML: one constant value (45.11 BCM) in all 22 years, so there is no variation to learn. The app shows the historical series, the ratio to agricultural withdrawal, and an area-proportional what-if estimate. Climate effects on irrigation demand cannot be estimated from this data."
+  },
+  "water_stress": {
+    "target": "SDG 6.4.2 Water Stress (%)",
+    "coverage": [
+      2000,
+      2023
+    ],
+    "distinct_values": 17,
+    "total_withdrawal_to_stress_ratio_min_max": [
+      0.630042857140967,
+      0.6862499999992916
+    ],
+    "corr_stress_vs_total_withdrawal_all_years": 0.7203396577026968,
+    "corr_stress_vs_total_withdrawal_official_years": 0.6986069178449362,
+    "official_withdrawal_years": [
+      2000,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017
+    ],
+    "constant_2017_2023": true,
+    "finding": "Water stress is a ratio built from withdrawals and (constant) renewable resources, so it is mathematically derived, not an independent measurement. It is flat at 112.93% for 2017-2023 and the FAO withdrawal inputs are imputed (interpolated or carried forward) in 2001-2009 and 2018-2023. Only 2000 and 2010-2017 are official.",
+    "forecast_attempt": {
+      "official_consecutive_years": "2010-2017",
+      "transitions": 7,
+      "persistence_MAE_pct_points": 1.2347124642857128,
+      "linear_trend_MAE_pct_points": 0.7600052042856902
+    },
+    "decision": "NOT VALIDATED. With <10 real observations (and test years 2021-2023 being copies of one value, which would make any persistence 'accuracy' meaningless) no ML forecast is trained. The app offers historical analysis and transparent what-if arithmetic only."
+  },
+  "splits": {
+    "train_end": 2017,
+    "validation": [
+      2018,
+      2020
+    ],
+    "test": [
+      2021,
+      2023
+    ],
+    "walk_forward_selection_years": [
+      2012,
+      2020
+    ],
+    "final_artifacts_trained_on": "all years <= 2023 (metrics come from the <=2020 fit scored on 2021-2023)"
+  }
+}
