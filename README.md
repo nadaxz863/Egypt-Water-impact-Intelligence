@@ -48,7 +48,7 @@ Explore the interactive application:
 
 ---
 
-## 🌍 Main Data Domains
+##  Main Data Domains
 
 | Domain | Key Indicators |
 |---|---|
@@ -61,7 +61,7 @@ Explore the interactive application:
 
 ---
 
-## ⚙️ Tools & Technologies
+##  Tools & Technologies
 
 | Technology | Purpose |
 |---|---|
