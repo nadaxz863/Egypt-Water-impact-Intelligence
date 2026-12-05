@@ -291,7 +291,7 @@ This project was developed collaboratively by:
 - **Project Type:** Graduation Project
 - **Domain:** Data Analytics, Business Intelligence & Machine Learning
 - **Repository:** [Egypt Water & Economic Intelligence](https://github.com/nadaxz863/Egypt-Water-impact-Intelligence)
-- **Live Application:** [Streamlit Application](https://ctqdgkttgo4lrhanzvhgaz.streamlit.app/)
+- **Live Application:** [Streamlit Application](https://egypt-water-intelligence-ats2wb5pt32t4lfvlifaew.streamlit.app/)
 
 ---
 
